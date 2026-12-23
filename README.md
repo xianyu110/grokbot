@@ -26,6 +26,8 @@
 
 **还没开通？** 人民币下单见 [第 3 章 · 怎么订阅与开通](#3-怎么订阅与开通)（购买页：https://chongzhi.chatgpt-plus.top/grok/ ，Grok Bot 月卡 ￥399）。
 
+**需要 API 调用？** 用 [TryAllAPI](https://tryallapi.com) 一个 Key 调用 Grok 4.7 / GPT-6.3 Astra / Claude Opus 5.6 等 278 个模型（OpenAI 兼容，Base URL `https://tryallapi.com/v1`）；各模型的实测介绍见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
 **最稳的用法只有一条链：**
 
 ```text
