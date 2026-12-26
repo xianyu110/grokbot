@@ -24,7 +24,7 @@
 | Grok Build | 写代码的 CLI / coding agent |
 | **Grok Bot** | **有电脑的 AI 同事**：登录、操作、定时、协作 |
 
-**还没开通？** 人民币下单见 [第 3 章 · 怎么订阅与开通](#3-怎么订阅与开通)（购买页：https://chongzhi.chatgpt-plus.top/grok/ ，Grok Bot 月卡 ￥399）。
+**还没开通？** 见 [第 3 章 · 怎么订阅与开通](#3-怎么订阅与开通)。
 
 **2026 年 12 月新功能速览（分批推送，以客户端实际显示为准）：**
 
@@ -178,7 +178,7 @@ macOS：打开 dmg，拖进 Applications。
 
 ## 3. 怎么订阅与开通
 
-Grok Bot 本身挂在 **Cursor / SuperGrok** 资格上。国内常见有两条路：官方原价订阅，或第三方 CDK 充值通道。下面两条都写清楚，按你的情况选。
+Grok Bot 本身挂在 **Cursor / SuperGrok** 资格上，按官方路径订阅并登录即可。
 
 ### 3.1 官方路径（原厂）
 
@@ -189,68 +189,7 @@ Grok Bot 本身挂在 **Cursor / SuperGrok** 资格上。国内常见有两条�
 
 适合：有外卡、能直连官方支付、希望账号完全自有。
 
-### 3.2 推荐购买通道（本教程对接）
-
-人民币下单走本教程对接页（2026-10-14 复核仍可下单）：
-
-**购买链接：<https://chongzhi.chatgpt-plus.top/grok/>**
-
-| 项目 | 页面信息（2026-10-14 实测） |
-|------|------------------------------|
-| 商品名 | **Grok Bot 月卡（399）** |
-| 标价 | **￥399.00** |
-| 说明 | 可用 Grok Heavy · 稳定使用一个月（以商品页为准） |
-| 发货 | 自动发货 |
-| 购买 | 游客可买 · 有库存时下单 |
-| 查单 | [订单查询](https://momoai.czvip.cn/guest/orders) |
-
-商品页要点（摘录，**以当下页面为准**）：
-
-- 售价 **￥399**，标题 **Grok Bot 月卡（399）**
-- 文案提及可用 **Grok Heavy**、稳定使用一个月
-- 游客可买，支付后按店铺规则自动发货
-- 开通方式与发货内容以商品页 / 客服说明为准；下单前确认账号与售后边界
-- 虚拟商品使用后一般不可二次销售；风控与封号以卖家规则为准
-
-> 旧域名 `maynor.czvip.cn` 同路径在 2026-10-14 已无法打开有效商品详情；请用上面的 **momoai** 链接。
-
-![订阅页](assets/13-momoai-buy-9.png)
-
-*发卡网购买页示意（截图可能仍显示旧价；下单以页面实时标价为准，当前为 ￥399）*
-
-#### 下单步骤（照着点）
-
-1. 打开 https://chongzhi.chatgpt-plus.top/grok/  
-2. 确认标题含「Grok Bot」、价格为 **￥399**（若页面改价，以页面为准）  
-3. 填写**常用邮箱**（收货 / 查单）  
-4. 购买数量一般填 `1`  
-5. 按页面提示完成支付  
-6. 到邮箱或 [订单查询](https://momoai.czvip.cn/guest/orders) 拿到开通信息  
-7. 按卖家说明完成开通后，安装 **Grok Bot** App 并登录  
-
-无货或未发货：先查单，保留支付截图，再联系客服。
-
-#### 开通后接到 Grok Bot
-
-```text
-下单成功并拿到开通信息
-  → 按商品页说明完成充值或激活
-  → 安装 Grok Bot，Sign in with Cursor（同一账号体系）
-  → 若来自 SuperGrok：Usage & Billing → Link SuperGrok（界面可能写 Link SuperGrok Heavy）
-  → 确认周额度后，回到第 1 章「10 分钟上手」
-```
-
-#### 购买前请知悉
-
-- 这是**第三方店铺**，不是 x.ai / Cursor 官方收银台。  
-- 请仔细阅读商品页质保、封号与售后边界。  
-- 密钥 / 账号信息不发到公开群；只用可收信邮箱下单。  
-
-> 官方独享订阅适合要长期稳定、企业合规的人；要人民币快捷开 **Grok Bot 月卡**，用上面链接，并仔细读商品页说明。
-
-
-
----
+若从 SuperGrok 接入：`Usage & Billing → Link SuperGrok`（界面可能写 Link SuperGrok Heavy），确认周额度后回到第 1 章「10 分钟上手」。
 
 ## 4. 资格、平台与隐私
 
@@ -748,8 +687,8 @@ Plugins 页重认证 → 对账号授权 → 组织变量是否缺失 → revoke
 ## 17. FAQ
 
 
-**怎么用人民币订阅？**  
-见 [第 3 章](#3-怎么订阅与开通)。购买页：https://chongzhi.chatgpt-plus.top/grok/ （Grok Bot 月卡 ￥399；以页面实时标价为准）。
+**怎么开通 Grok Bot？**  
+见 [第 3 章](#3-怎么订阅与开通)，按官方 Cursor / SuperGrok 路径订阅并登录。
 
 
 **关电脑还能干活吗？**  
@@ -857,7 +796,6 @@ Teach a task 可用时可以（约 10 分钟上限）。
 | 02-handover.png | assets/02-handover.png |
 | 03-keys-and-meetup.png | assets/03-keys-and-meetup.png |
 | 04-small-site-promo.png | assets/04-small-site-promo.png |
-| 13-momoai-buy-9.png | assets/13-momoai-buy-9.png |
 
 ---
 
