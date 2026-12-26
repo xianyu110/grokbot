@@ -2,9 +2,9 @@
 
 > 在线精美版：[https://xianyu110.github.io/grokbot/](https://xianyu110.github.io/grokbot/)
 
-> 更新日期：2026-10-14  
+> 更新日期：2026-12-26  
 > 适用：想从 0 把 Grok Bot 用到「能定时交作业」的人  
-> 依据优先：[官方文档 docs.x.ai/grok-bot](https://docs.x.ai/grok-bot/overview)；资格与价格以 [x.ai/bot](https://x.ai/bot) / App 内账单为准  
+> 依据优先：[官方文档 docs.grok.com/grok-bot](https://docs.grok.com/grok-bot/overview)；资格与价格以 [x.ai/bot](https://x.ai/bot) / App 内账单为准  
 > 截图来源：Flavio Copes 实机教程、awesome-grok-bot 公开实录、官方文档页；截图已收录于本仓库 `docs/assets/`
 
 ---
@@ -27,6 +27,19 @@
 **还没开通？** 人民币下单见 [第 3 章 · 怎么订阅与开通](#3-怎么订阅与开通)（购买页：https://chongzhi.chatgpt-plus.top/grok/ ，Grok Bot 月卡 ￥399）。
 
 **需要 API 调用？** 用 [TryAllAPI](https://tryallapi.com) 一个 Key 调用 Grok 4.7 / GPT-6.3 Astra / Claude Opus 5.6 等 278 个模型（OpenAI 兼容，Base URL `https://tryallapi.com/v1`）；各模型的实测介绍见 [全模型实测汇总](https://xianyu110.github.io/tryallapi-hub/)。
+
+**2026 年 12 月新功能速览（分批推送，以客户端实际显示为准）：**
+
+- **Point and Chat**（12-11 / 12-18 / 12-20）：macOS 可指屏提问，选择以 chip 留在草稿，发送后可继续用其他应用。
+- **Slack / Teams 深度协作**（12-18 / 12-20）：Slack 线程 `@Bot`、私信、读取其他 Bot 上下文并派活；Teams 频道可监听全部帖子。
+- **聊天内构建并发布 Web App**（12-14）：带托管、数据库、登录与分享权限，上线前做安全检查。
+- **Skill 与背景知识升级**（12-14 / 12-18）：个人 Bot 也能保存 Skill；Skill 可附带文件、编辑历史与 Roll back，无需开云电脑即可读取；可长期保留背景资料。
+- **Routine 升级**（12-14 / 12-15）：Outlook 新邮件触发、Code Mode 更快更省 token、手机端 `Add routine` 与 Run history。
+- **语音与多端入口**（12-15 / 12-18 / 12-22）：回复 `Read aloud`、Apple Watch App、iMessage、CarPlay。
+- **消费与审批**（12-11 / 12-12 / 12-16）：聊天内购物车、`pay now, auto approve`、餐厅一键订座、活动一键购票；消费类动作务必留在审批边界内。
+- **计算机管理**（12-09 / 12-14 / 12-20）：拖拽隐藏 Bot、`Erase computer`、X Premium 获得 Bot computer 与 routines（以账号显示为准）。
+
+完整变更见 [官方更新日志](https://grok.com/product/bot/changelog)。
 
 **最稳的用法只有一条链：**
 
@@ -155,6 +168,9 @@ macOS：打开 dmg，拖进 Applications。
 5. **Skill + Routine** 把流程固化  
 6. **多 Bot 可并行交接**（仍共用一台电脑）  
 7. **可从 X tag `@bot` 派活**（地区有限；结果在 App）
+8. **Point and Chat**（12 月）：指屏把 Bot 指向任意内容提问或派活，聊天保持置顶
+9. **聊天内构建并发布 Web App**（12 月）：托管 / 数据库 / 登录一步到位，带 Publish card 与安全检查
+10. **Slack / Teams 深度协作**（12 月）：在常用办公频道里直接 `@Bot` 协作
 
 ![桌面界面](docs/assets/10-datacamp-app.png)
 
@@ -263,8 +279,11 @@ Grok Bot 本身挂在 **Cursor / SuperGrok** 资格上。国内常见有两条�
 | iPhone | iOS 18+ |
 | Android | 9+（以 FAQ 为准） |
 | iPad | iPadOS 18+（与 iPhone 同用 iOS App） |
+| Apple Watch | iPhone 1.31.0+ 配套 App，支持表盘 complication（12-15） |
 
 早期文章写「无 Linux 客户端」的，已过时。
+
+2026 年 12 月还新增 **iMessage**（可直接短信或群聊 Bot，12-22）与 **Apple CarPlay**（车内语音派活，12-18），以设备与账号实际可用性为准。
 
 ### 隐私硬门槛
 
@@ -293,6 +312,7 @@ Grok Bot **需要云端数据存储**。Cursor 若仍是 **Legacy Privacy Mode**
 | **App** | Settings → Updates → Check for Updates |
 | **云电脑** | Settings → Computer → **Update Bot's Computer**（尽量保留持久文件与登录） |
 | **不可达时** | 错误态里的 **Recover**（不在 Settings） |
+| **清空重来** | Settings → Computer → **Erase computer**（12-20，清空云电脑、从全新状态开始） |
 | **最后手段** | **Reset Bot's Computer**（可能丢未同步工作） |
 
 更 App ≠ 重置云电脑。
@@ -361,7 +381,7 @@ Grok Bot **需要云端数据存储**。Cursor 若仍是 **Legacy Privacy Mode**
 ### 固定 / 隐藏 / 复制 / 删除
 
 - **Pin**：钉在侧栏  
-- **Hide**：从列表隐藏，**不**暂停 Routine  
+- **Hide**：从列表隐藏，**不**暂停 Routine；12-09 起可直接拖到 **Hidden Bots** 隐藏、拖回列表显示  
 - **Duplicate**：复制 profile / Skill / Routine；不复制聊天与记忆  
 - **Delete**：删对话与其 Routine；**共享电脑上的文件与登录可能仍在**  
 
@@ -394,6 +414,8 @@ Outcome · Sources · Constraints · Deliverable · Review point
 5. 稳定后再 Routine  
 6. **第一次定时任务盯完整场**
 
+**语音与朗读补充（12 月）：** 回复菜单提供 **Read aloud / Stop reading**；语音通话可切换声音、语言与语速，显示通话记录与文字稿（仅单聊，不支持群聊；手机来电或 FaceTime 接管时会结束通话）。
+
 ---
 
 ## 9. 云端电脑与本机电脑
@@ -413,6 +435,8 @@ Outcome · Sources · Constraints · Deliverable · Review point
 - 关预览 / 关本机 **不停**云端工作  
 - 密码、Passkey、2FA、CAPTCHA、支付 → **接管完成，再交还**  
 - 出现 Secret Request 就在卡片里填，不要贴进聊天  
+- 全屏计算机的退出快捷键可在 **Settings → General → Input** 选择（双按 Option/Alt、双按 Control 或 Shift+Escape，12-16）  
+- 受信任 CA 证书在 **Settings → Computer → Trusted CA certificates** 管理（12-08）  
 
 ### 工作区
 
@@ -433,6 +457,8 @@ Settings → General → Bot → **Execution on Local Computer**（已注册本�
 1. 侧栏 **Connect apps**（或 Settings → Plugins）→ Add  
 2. 浏览器授权  
 3. 聊天里 `@` 挂接 Connector / Bot / Routine；`/` 引用 Skill  
+
+12-20 起，在消息框输入 `@` + 应用名也能找到**尚未连接**的应用并直接点 **Connect**。12 月新增 OneNote、Microsoft Dynamics 365 Sales、QuickBooks、Google Search Console、Outlook 等连接器，以 **Connect apps** 内实际列表为准。
 
 Connector **账号级共享**，不是某个 Bot 私有。
 
@@ -457,6 +483,10 @@ Connector **账号级共享**，不是某个 Bot 私有。
 - 加密或怪格式可先转 PDF / CSV / 文本  
 
 说明每个附件角色，例如：「PDF 是政策原文，表格是本月流水；对账后另存新表，勿改原件。」
+
+### 卡片化交付（12 月）
+
+聊天内可直接出现交互卡片：购物车与结账、餐厅推荐与一键 **Reserve**、附近活动一键购票、航班搜索与选座、**Spending / Balances / Transactions** 财务卡片、**Holdings** 持仓卡片等。卡片化让结果更易核对，但**付款、下单、预订仍应留在审批边界内**。
 
 ### 可审查结果
 
@@ -496,6 +526,8 @@ Connector **账号级共享**，不是某个 Bot 私有。
 `/` 引用；看不到就去 Settings → Plugins → **Yours** 给当前 Bot 启用。  
 **手动跑通再保存**；Skill 要窄。
 
+**12 月更新：** 个人 Bot 无需团队也能学习并保存 Skill，Bot 的 **Library** 会列出已保存的 Skill；Skill 可附带文件（可编辑、查看编辑历史、**Roll back**，Bot 无需开启云电脑即可读取）；你也可以给 Bot 提供长期保留的背景资料（链接 / 文件 / 文本），并可随时移除。团队场景下可将私有 Skill **Publish** 给队友，并用 **Sync** 推送后续修改。
+
 ### Teach a task
 
 1. 一对一对话 + 电脑视图 → Teach a task  
@@ -518,6 +550,8 @@ Connector **账号级共享**，不是某个 Bot 私有。
 管理：Bot → **View conversation details** → **Routines**  
 上限：每 Bot 约 **50** 条；每条保留约 **20** 次历史；日程间隔至少约 **5 分钟**。删除不可撤销。  
 **隐藏 Bot 不会停 Routine。** 长时间未打开 App 时，产品可能询问是否继续跑 Routine，无应答则暂停。
+
+**12 月更新：** Outlook 新邮件到达可立即触发 Routine；Routine 转入 **Code Mode**（执行更快、复杂任务更省 token）；手机端可在 Bot 资料页点 **Add routine** 创建，并在 **Run history** 查看 Running / Succeeded / Failed；Team Bot 的 Routine 可设置「仅我」或「所有有权限的人」使用。频繁触发（每小时、繁忙 Slack 频道）会很快耗尽周额度，先收窄触发条件再考虑提高额度。
 
 ![Routine DataCamp](docs/assets/12-datacamp-routine.png)
 
@@ -558,6 +592,14 @@ Settings → General → Auto-review
 
 写窄规则；避免「浏览器里什么都允许」。
 
+**12 月消费与审批补充：**
+
+- 在聊天里回复 `yes` 即可批准**单个**待处理审批卡（与点 Yes / Pay 等价）。
+- 聊天内购物车支持 **Checkout**；可在聊天中开关购买自动审批，或用 `pay now, auto approve` 立即批准订单。
+- 餐厅订座、活动购票、一键下单等新能力默认应要求审批；**Do Not Call** 名单受保护，团队管理员可关闭 **Phone calls** 开关。
+- Gmail / Outlook 草稿默认需要审查；文件在草稿生成后发生变动时不会发送，会重新打开卡片。
+- Bot 主动发出的邮件（如 Routine 触发）始终以草稿等待审批。
+
 ### 回收权限
 
 1. 暂停 / 删除 Routine  
@@ -581,6 +623,8 @@ Settings → General → Auto-review
 
 群聊规模社区常见约 **2–6** 个 Bot（以客户端为准）。
 
+**Slack / Teams 协作（12 月）：** 在任意 Slack 线程 `@Bot`，你自己的 Bot 会以自身名称和头像回复；也可私信 `@Bot` 一对一聊天。`@Bot` 可读取你其他 Bot 的工作上下文，并把任务交给最合适的 Bot；多人同线程 `@Bot` 时各自获得自己的 Bot。Teams 频道中的 Bot 可听取频道全部帖子，经所有者 / 管理员批准后，channel routine 可在未提及 Bot 的帖子上运行。Team Bot 也可共享给同组织的其他团队或整个组织。
+
 ### 分享
 
 Share → **Create template** → Copy link（Public 或 Team-only）→ 对方在 x.ai 预览后 **Add to Grok Bot**。  
@@ -596,7 +640,7 @@ Share → **Create template** → Copy link（Public 或 Team-only）→ 对方�
 
 ## 15. 场景 Prompt 模板
 
-来源：[官方 Use cases](https://docs.x.ai/grok-bot/use-cases)。套路一律：**只读准备 → 你审查 → 再加批准动作 / Routine**。
+来源：[官方 Use cases](https://docs.grok.com/grok-bot/use-cases)。套路一律：**只读准备 → 你审查 → 再加批准动作 / Routine**。
 
 ![官方 Use cases](docs/assets/07-use-cases.png)
 
@@ -665,6 +709,12 @@ Share → **Create template** → Copy link（Public 或 Team-only）→ 对方�
 | 用量 | Usage & Billing |
 | 更 App | Check for Updates |
 | 更云电脑 | Update Bot's Computer |
+| 清空云电脑 | Settings → Computer → Erase computer（12-20，慎用） |
+| 指屏提问 | macOS 菜单栏 / 快捷键 → Point and Chat（12-11） |
+| 回复朗读 | 回复菜单 → Read aloud（12-18） |
+| 隐藏 Bot | 拖到 Hidden Bots / 拖回列表（12-09） |
+| 手机加 Routine | Bot 资料页 → Add routine / Run history（12-15） |
+| 更新日志 | 账户菜单 → Changelog（12-08） |
 
 单 Bot 信息：点聊天标题里的名字（或 `Cmd+Shift+I`）。
 
@@ -726,10 +776,19 @@ Teach a task 可用时可以（约 10 分钟上限）。
 不会。
 
 **能在 X 上 @bot 派活吗？**  
-可以（见 [Tag @bot on X](https://docs.x.ai/grok-bot/tag-on-x)）：在帖子或回复里 tag `@bot`，主 Bot 接任务，`@bot` 公开短回确认。需把 X 账号连到 Grok 账号，且**不是所有地区**可用。结果在 Grok Bot App 对话里，不在 X 长文回复。
+可以（见 [Tag @bot on X](https://docs.grok.com/grok-bot/tag-on-x)）：在帖子或回复里 tag `@bot`，主 Bot 接任务，`@bot` 公开短回确认。需把 X 账号连到 Grok 账号，且**不是所有地区**可用。结果在 Grok Bot App 对话里，不在 X 长文回复。
 
 **能语音下任务吗？**  
 能。桌面 `Cmd/Ctrl+D` 听写；也可 Start voice chat。手机用 Start dictation / voice chat。
+
+**2026 年 12 月新增了哪些值得用的能力？**  
+见 [先看结论 · 12 月新功能速览](#先看结论30-秒)。重点：Point and Chat、Slack / Teams 协作、聊天内发布 Web App、Skill 附带文件与 Roll back、Outlook 邮件触发 Routine、Read aloud、Apple Watch / iMessage / CarPlay、聊天内购物车与一键订座。分批推送，以客户端实际显示为准。
+
+**能在 Slack / Teams 里直接用 Bot 吗？**  
+可以（12 月更新）：Slack 线程 `@Bot` 或私信 `@Bot` 会调用你自己的 Bot，并可读取其他 Bot 的上下文派活；Teams 频道 Bot 可监听全部帖子（channel routine 需管理员批准）。
+
+**能让它订餐、买票或下单吗？**  
+能，12 月已支持餐厅一键 **Reserve**、附近活动一键购票、聊天内购物车与结账。建议先设置好 Auto Review 与审批边界，再用 `pay now, auto approve` 等口令控制自动购买，避免误扣费。
 
 **模型能自选吗？**  
 通常无模型下拉，由产品路由（官方：Cursor 管理选型，无面向用户的模型选择器；用量统计可看到实际服务模型）。近期产品更新可能把部分任务路由到更强模型（社区/公开讨论常提到 Opus 级等），**不以本教程宣称固定可用某一模型名**——以 App 内用量与官方说明为准。
@@ -740,20 +799,23 @@ Teach a task 可用时可以（约 10 分钟上限）。
 
 ### 官方
 
-- https://docs.x.ai/grok-bot/overview  
-- https://docs.x.ai/grok-bot/get-started  
-- https://docs.x.ai/grok-bot/computer-and-apps  
-- https://docs.x.ai/grok-bot/bots  
-- https://docs.x.ai/grok-bot/skills-routines-and-automations  
-- https://docs.x.ai/grok-bot/files-and-results  
-- https://docs.x.ai/grok-bot/use-cases  
-- https://docs.x.ai/grok-bot/approvals-security-and-privacy  
-- https://docs.x.ai/grok-bot/faq  
-- https://docs.x.ai/grok-bot/troubleshooting  
-- https://docs.x.ai/grok-bot/tag-on-x  
-- https://docs.x.ai/grok-bot/mobile  
-- https://docs.x.ai/grok-bot/security  
-- https://docs.x.ai/grok-bot/chat-and-collaboration  
+- https://docs.grok.com/grok-bot/overview  
+- https://docs.grok.com/grok-bot/get-started  
+- https://docs.grok.com/grok-bot/computer-and-apps  
+- https://docs.grok.com/grok-bot/bots  
+- https://docs.grok.com/grok-bot/skills-routines-and-automations  
+- https://docs.grok.com/grok-bot/files-and-results  
+- https://docs.grok.com/grok-bot/use-cases  
+- https://docs.grok.com/grok-bot/approvals-security-and-privacy  
+- https://docs.grok.com/grok-bot/faq  
+- https://docs.grok.com/grok-bot/troubleshooting  
+- https://docs.grok.com/grok-bot/tag-on-x  
+- https://docs.grok.com/grok-bot/mobile  
+- https://docs.grok.com/grok-bot/security  
+- https://docs.grok.com/grok-bot/chat-and-collaboration  
+- https://docs.grok.com/grok-bot/slack
+- https://docs.grok.com/grok-bot/routine-triggers
+- [官方更新日志](https://grok.com/product/bot/changelog)
 - https://x.ai/bot  
 
 ### 社区精选
