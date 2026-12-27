@@ -1,0 +1,1707 @@
+[
+  {
+    "category": "books",
+    "source": "curated",
+    "summary": "铁柱AGI 的 25 章中文在线教程，可按角色和案例查找内容。",
+    "tags": [
+      "中文",
+      "入门"
+    ],
+    "title": "Grok Bot 新手指南",
+    "url": "https://bot.fmcat.top"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "设置审批边界，了解安全和隐私相关规则。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Approvals and privacy",
+    "url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何使用 Grok Bot 构建和管理应用。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Apps",
+    "url": "https://docs.grok.com/grok-bot/apps"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "创建、配置和管理自己的 Bot。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Create and manage Bots",
+    "url": "https://docs.grok.com/grok-bot/bots"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "学习与 Bot 对话，以及多个 Bot 之间的协作方式。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Message and collaborate",
+    "url": "https://docs.grok.com/grok-bot/chat-and-collaboration"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解云端电脑、浏览器和应用的使用方法。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Use the computer and apps",
+    "url": "https://docs.grok.com/grok-bot/computer-and-apps"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "管理组织内 Bot 使用的电脑。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Manage computers",
+    "url": "https://docs.grok.com/grok-bot/computers"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "学习创建团队 Bot 并分享给团队成员。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Create and share a Team Bot",
+    "url": "https://docs.grok.com/grok-bot/create-a-team-bot"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何通过深度链接打开 Grok Bot 功能。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Deep links",
+    "url": "https://docs.grok.com/grok-bot/deep-links"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何在组织内部署 Grok Bot。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Deploy to your organization",
+    "url": "https://docs.grok.com/grok-bot/deployment"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "查看官方对常见问题的解答。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：FAQ",
+    "url": "https://docs.grok.com/grok-bot/faq"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何提供文件、接收和检查 Bot 交付的结果。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Files and results",
+    "url": "https://docs.grok.com/grok-bot/files-and-results"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "从创建第一个 Bot 开始，完成并检查第一次任务。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Get started",
+    "url": "https://docs.grok.com/grok-bot/get-started"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 Grok Bot 的工作方式和核心概念。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：How Grok Bot works",
+    "url": "https://docs.grok.com/grok-bot/how-grok-bot-works"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "管理企业用户身份和访问权限。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Identity and access",
+    "url": "https://docs.grok.com/grok-bot/identity-and-access"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解推理钩子的配置和用途。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Inference hooks",
+    "url": "https://docs.grok.com/grok-bot/inference-hooks"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 Bot 主动发起任务的行为及相关控制方式。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：When your Bot takes initiative",
+    "url": "https://docs.grok.com/grok-bot/initiative"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "学习创建页面并与他人分享。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Make and share a page",
+    "url": "https://docs.grok.com/grok-bot/make-and-share-a-page"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 MCP 支持以及如何连接外部工具。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：MCP support",
+    "url": "https://docs.grok.com/grok-bot/mcp"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 Grok Bot 的会议相关功能。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Meetings",
+    "url": "https://docs.grok.com/grok-bot/meetings"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何在 Microsoft Teams 中使用 Grok Bot。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Microsoft Teams",
+    "url": "https://docs.grok.com/grok-bot/microsoft-teams"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何在移动设备上使用 Grok Bot。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot for mobile",
+    "url": "https://docs.grok.com/grok-bot/mobile"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 Okta Verify 和 FastPass 的相关设置。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Okta Verify and FastPass",
+    "url": "https://docs.grok.com/grok-bot/okta-fastpass"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "介绍 Grok Bot 的基本能力，以及 Bot 共享的持久云端电脑。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 概览",
+    "url": "https://docs.grok.com/grok-bot/overview"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 Grok Bot 的 Pages 功能。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Pages",
+    "url": "https://docs.grok.com/grok-bot/pages"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解私有网络连接方式。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Private networks",
+    "url": "https://docs.grok.com/grok-bot/private-networks"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 TLS 检查代理的相关配置。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：TLS-inspecting proxies",
+    "url": "https://docs.grok.com/grok-bot/proxies"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解启动 Routine 的各类触发条件。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Routine triggers",
+    "url": "https://docs.grok.com/grok-bot/routine-triggers"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "查看企业安全设置和相关文档。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Security",
+    "url": "https://docs.grok.com/grok-bot/security"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "配置企业审批和自动审查规则。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Approvals and auto-review",
+    "url": "https://docs.grok.com/grok-bot/security/approvals-and-auto-review"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解企业环境中 Bot 电脑的安全设置。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Bot computers",
+    "url": "https://docs.grok.com/grok-bot/security/bot-computers"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解企业数据和隐私保护设置。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Data and privacy",
+    "url": "https://docs.grok.com/grok-bot/security/data-and-privacy"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解日志记录和审计功能。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Logging and audit",
+    "url": "https://docs.grok.com/grok-bot/security/logging-and-audit"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解企业网络和连接配置。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Network and connectivity",
+    "url": "https://docs.grok.com/grok-bot/security/network-and-connectivity"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "查看官方推荐的企业配置。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Recommended configuration",
+    "url": "https://docs.grok.com/grok-bot/security/recommended-configuration"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "管理 Grok Bot 设置和通知。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Settings and notifications",
+    "url": "https://docs.grok.com/grok-bot/settings-and-notifications"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解企业单租户部署方式。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Single tenant deployment",
+    "url": "https://docs.grok.com/grok-bot/single-tenant"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "将重复任务保存为 Skill，并通过 Routine 自动执行。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Skills and routines",
+    "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何在 Slack 中使用和连接 Grok Bot。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Slack",
+    "url": "https://docs.grok.com/grok-bot/slack"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解如何在 X 上通过提及 Bot 发起交互。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Tag @bot on X",
+    "url": "https://docs.grok.com/grok-bot/tag-on-x"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解供团队共同使用的 Team Bots。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Team Bots",
+    "url": "https://docs.grok.com/grok-bot/team-bots"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "面向团队和企业管理员的管理概览。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Admin overview",
+    "url": "https://docs.grok.com/grok-bot/teams-and-enterprises"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "排查 Grok Bot 使用过程中遇到的问题。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Troubleshooting",
+    "url": "https://docs.grok.com/grok-bot/troubleshooting"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "浏览适合交给 Grok Bot 处理的典型使用场景。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Use cases",
+    "url": "https://docs.grok.com/grok-bot/use-cases"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 Vault 和安全登录的使用方法。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Vault and secure sign-in",
+    "url": "https://docs.grok.com/grok-bot/vault"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 The X Subscription 中包含的 Grok Bot 权益。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot on The X Subscription",
+    "url": "https://docs.grok.com/x-subscription/grok-bot"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解 The X Subscription 用户如何登录 Grok Bot。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot sign-in",
+    "url": "https://docs.grok.com/x-subscription/grok-bot-sign-in"
+  },
+  {
+    "category": "official",
+    "source": "official",
+    "summary": "了解官方推荐好友计划的相关说明。",
+    "tags": [
+      "官方文档"
+    ],
+    "title": "Grok Bot：Refer friends",
+    "url": "https://docs.grok.com/x-subscription/referral-program"
+  },
+  {
+    "category": "community",
+    "source": "curated",
+    "summary": "英文深度教程，讲解任务规划、示范教学、结果检查和多 Bot 管理。",
+    "tags": [
+      "英文",
+      "实战"
+    ],
+    "title": "Flavio Copes：深入了解 Grok Bot",
+    "url": "https://flaviocopes.com/grok-bot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Learn quant trading from zero with Grok Bot: 44 strategies, 13 backtests, 100 prompts and a 7-agent paper-trading desk that runs 24/7.",
+      "forks": 16,
+      "full_name": "51bodila/awesome-grokbot-trading",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-12-11T00:04:51Z",
+      "stars": 58
+    },
+    "source": "discovered",
+    "summary": "介绍 Grok Bot 使用方法的社区教程。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "51bodila/awesome-grokbot-trading",
+    "url": "https://github.com/51bodila/awesome-grokbot-trading"
+  },
+  {
+    "category": "books",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot 中文教程 / AI Agent 中文教程：26 章教程、40 套任务指令、36 条 FAQ、故障诊断与安全检查，非官方｜Unofficial Chinese Grok Bot & AI agent tutorial ｜ 微信 AIPMAndy · 官网 https://metaver.vip/",
+      "forks": 1,
+      "full_name": "AIPMAndy/grok-bot-handbook",
+      "license": "MIT",
+      "pushed_at": "2026-12-18T18:39:10Z",
+      "stars": 8
+    },
+    "source": "curated",
+    "summary": "带练习验收的中文系统教程，包含任务指令、故障诊断和七天上手计划。",
+    "tags": [
+      "中文",
+      "入门",
+      "练习"
+    ],
+    "title": "AIPMAndy/grok-bot-handbook",
+    "url": "https://github.com/aipmandy/grok-bot-handbook"
+  },
+  {
+    "category": "books",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot 中文指南",
+      "forks": 0,
+      "full_name": "anightmonarch/grokbot-guide",
+      "license": "MIT",
+      "pushed_at": "2026-10-21T14:38:01Z",
+      "stars": 15
+    },
+    "source": "curated",
+    "summary": "中文实践手册，按快速入门、Bot 模板、使用场景和工作台组织内容。",
+    "tags": [
+      "中文",
+      "入门"
+    ],
+    "title": "anightmonarch/grokbot-guide",
+    "url": "https://github.com/anightmonarch/grokbot-guide"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "A curated list of ready-to-use Grok bot templates across productivity, sales, marketing, ops, success, and personal workflows.",
+      "forks": 18,
+      "full_name": "Anil-matcha/awesome-grok-bot",
+      "license": null,
+      "pushed_at": "2026-09-20T05:09:59Z",
+      "stars": 90
+    },
+    "source": "discovered",
+    "summary": "汇总 Grok Bot 相关资源的社区目录。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "Anil-matcha/awesome-grok-bot",
+    "url": "https://github.com/anil-matcha/awesome-grok-bot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot 出海增长开工包：一份技能包，让你的 Grok Bot 搭出按岗位分工的出海增长 Bot 团队。由 BeatAPI 出品。",
+      "forks": 6,
+      "full_name": "BeatAPI/grokbot-growth",
+      "license": "MIT",
+      "pushed_at": "2026-10-31T10:46:52Z",
+      "stars": 27
+    },
+    "source": "discovered",
+    "summary": "Grok Bot 出海增长开工包：一份技能包，让你的 Grok Bot 搭出按岗位分工的出海增长 Bot 团队。由 BeatAPI 出品。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "BeatAPI/grokbot-growth",
+    "url": "https://github.com/beatapi/grokbot-growth"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "90 Grok Bot marketplace agents as DeepSeek Harness plugin bundles with a plugin-market index",
+      "forks": 9,
+      "full_name": "brokep/grok-bots-for-deepseek-harness",
+      "license": null,
+      "pushed_at": "2026-10-15T15:30:04Z",
+      "stars": 54
+    },
+    "source": "discovered",
+    "summary": "连接 Grok Bot 与其他工具或平台的社区集成项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "brokep/grok-bots-for-deepseek-harness",
+    "url": "https://github.com/brokep/grok-bots-for-deepseek-harness"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "GAP — Grokbot And Pi: use Pi as a Grok Bot subagent via pi-task (RPC), with webhook wake and a disaster-delete guard",
+      "forks": 2,
+      "full_name": "Chasen-Liao/grokbot-and-pi",
+      "license": "MIT",
+      "pushed_at": "2026-11-11T13:33:26Z",
+      "stars": 29
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "Chasen-Liao/grokbot-and-pi",
+    "url": "https://github.com/chasen-liao/grokbot-and-pi"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Searchable library of Grok Bot use cases, prompts and workflows.",
+      "forks": 4,
+      "full_name": "ChrisHKAI/usegrokbot",
+      "license": "MIT",
+      "pushed_at": "2026-12-27T00:03:25Z",
+      "stars": 34
+    },
+    "source": "discovered",
+    "summary": "提供 Grok Bot 模板、角色配置或提示词的社区项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "ChrisHKAI/usegrokbot",
+    "url": "https://github.com/chrishkai/usegrokbot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "GrokBot gives the orders. GPT-6.3 Astra writes the code. 20 recipes: Sentry, PagerDuty, Linear, Slack, email or CI signal in, tested fix out. No API key.",
+      "forks": 3,
+      "full_name": "chuplung/grokbot-x-astra",
+      "license": "MIT",
+      "pushed_at": "2026-12-12T21:45:11Z",
+      "stars": 47
+    },
+    "source": "discovered",
+    "summary": "提供 Grok Bot 模板、角色配置或提示词的社区项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "chuplung/grokbot-x-astra",
+    "url": "https://github.com/chuplung/grokbot-x-astra"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Your GrokBots forget, repeat mistakes and lose work at the limit. This fixes it. One shared brain for all your Bots, plus everything ChatGPT, Claude and Gemini know about you.",
+      "forks": 10,
+      "full_name": "chuplung/unstoppable-grokbot",
+      "license": "MIT",
+      "pushed_at": "2026-12-11T18:39:12Z",
+      "stars": 63
+    },
+    "source": "discovered",
+    "summary": "帮助 Grok Bot 保存和整理工作信息的社区项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "chuplung/unstoppable-grokbot",
+    "url": "https://github.com/chuplung/unstoppable-grokbot"
+  },
+  {
+    "category": "templates",
+    "github": {
+      "archived": false,
+      "description": "The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a catalog you can paste into Grok Bot today.",
+      "forks": 37,
+      "full_name": "cobusgreyling/grok-bot-templates",
+      "license": "MIT",
+      "pushed_at": "2026-09-24T13:37:05Z",
+      "stars": 185
+    },
+    "source": "curated",
+    "summary": "英文模板工程套件，提供 Bot 模板规范、评分、命令行工具和测试。",
+    "tags": [
+      "英文",
+      "模板规范"
+    ],
+    "title": "cobusgreyling/grok-bot-templates",
+    "url": "https://github.com/cobusgreyling/grok-bot-templates"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot companion for T3 Code.",
+      "forks": 24,
+      "full_name": "Deepusleepy/t3-tots",
+      "license": "MIT",
+      "pushed_at": "2026-12-23T16:05:37Z",
+      "stars": 261
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "Deepusleepy/t3-tots",
+    "url": "https://github.com/deepusleepy/t3-tots"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Biến Grok Bot thành lớp điều phối, DeepSeek Harness làm worker giá rẻ — tiết kiệm quota, chạy liên tục",
+      "forks": 10,
+      "full_name": "diginno-net/grokbot-dsh-orchestrator-vn",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-10-21T14:58:55Z",
+      "stars": 31
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "diginno-net/grokbot-dsh-orchestrator-vn",
+    "url": "https://github.com/diginno-net/grokbot-dsh-orchestrator-vn"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot's official external channel gateway, with a return path you choose.",
+      "forks": 11,
+      "full_name": "dimpurr/grok-bot-gateway",
+      "license": "Apache-2.0",
+      "pushed_at": "2026-11-05T12:26:56Z",
+      "stars": 29
+    },
+    "source": "discovered",
+    "summary": "连接 Grok Bot 与其他工具或平台的社区集成项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "dimpurr/grok-bot-gateway",
+    "url": "https://github.com/dimpurr/grok-bot-gateway"
+  },
+  {
+    "category": "directories",
+    "github": {
+      "archived": false,
+      "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai",
+      "forks": 156,
+      "full_name": "elie222/botdirectory.ai",
+      "license": "MIT",
+      "pushed_at": "2026-12-26T08:36:13Z",
+      "stars": 399
+    },
+    "source": "curated",
+    "summary": "支持 Grok Bot 等多个平台的开源提示词目录，提供 API、MCP 和插件。",
+    "tags": [
+      "提示词",
+      "MCP"
+    ],
+    "title": "elie222/botdirectory.ai",
+    "url": "https://github.com/elie222/botdirectory.ai"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Ready-to-use Grok Bot profiles with focused outcomes, explicit approval boundaries, and separate specification, implementation, and verification roles.",
+      "forks": 17,
+      "full_name": "HAEGONG/grok-bot-profiles",
+      "license": "CC-BY-4.0",
+      "pushed_at": "2026-08-27T06:25:19Z",
+      "stars": 73
+    },
+    "source": "discovered",
+    "summary": "提供 Grok Bot 模板、角色配置或提示词的社区项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "HAEGONG/grok-bot-profiles",
+    "url": "https://github.com/haegong/grok-bot-profiles"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "A plugin for Grok Bot: search Xiaohongshu in the browser where the account is already signed in, collect the titles and links, and send them back into the Grok Bot chat.",
+      "forks": 1,
+      "full_name": "HongtianChan/Grokbot-RedNote",
+      "license": "MIT",
+      "pushed_at": "2026-12-19T18:11:46Z",
+      "stars": 49
+    },
+    "source": "discovered",
+    "summary": "连接 Grok Bot 与其他工具或平台的社区集成项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "HongtianChan/Grokbot-RedNote",
+    "url": "https://github.com/hongtianchan/grokbot-rednote"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Unofficial 2D SVG bot animation lab, visual timeline editor, and framework-free Web Component.",
+      "forks": 9,
+      "full_name": "iduu/grokbot-animation",
+      "license": null,
+      "pushed_at": "2026-09-04T03:15:51Z",
+      "stars": 50
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "iduu/grokbot-animation",
+    "url": "https://github.com/iduu/grokbot-animation"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Unofficial Linux port of the Grok Bot desktop app ",
+      "forks": 3,
+      "full_name": "jakob-bu/grok-bot-linux-unofficial",
+      "license": "MIT",
+      "pushed_at": "2026-08-29T15:41:39Z",
+      "stars": 34
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "jakob-bu/grok-bot-linux-unofficial",
+    "url": "https://github.com/jakob-bu/grok-bot-linux-unofficial"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot factory: software, research, and general-purpose on Grok Ship OS",
+      "forks": 21,
+      "full_name": "jaredtrichard/grok-factory",
+      "license": null,
+      "pushed_at": "2026-10-05T18:51:29Z",
+      "stars": 83
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "jaredtrichard/grok-factory",
+    "url": "https://github.com/jaredtrichard/grok-factory"
+  },
+  {
+    "category": "templates",
+    "github": {
+      "archived": false,
+      "description": "195 SKILL.md playbooks for Grok Bot. Browse at grokbotskills.vercel.app",
+      "forks": 12,
+      "full_name": "jaskirat1616/grok-skills",
+      "license": "MIT",
+      "pushed_at": "2026-08-30T03:56:36Z",
+      "stars": 39
+    },
+    "source": "curated",
+    "summary": "可按任务挑选的英文 Grok Skill 集合，适合参考和改写为自定义技能。",
+    "tags": [
+      "英文",
+      "Skills"
+    ],
+    "title": "jaskirat1616/grok-skills",
+    "url": "https://github.com/jaskirat1616/grok-skills"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "macOS iMessage skill for Grok Bot — local launchd helper bridge to read, triage, search, and send iMessages",
+      "forks": 8,
+      "full_name": "jeffhuber/grokbot-imessage-skill",
+      "license": "MIT",
+      "pushed_at": "2026-12-26T20:32:37Z",
+      "stars": 50
+    },
+    "source": "discovered",
+    "summary": "为 Grok Bot 扩展任务能力的社区 Skill 项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "jeffhuber/grokbot-imessage-skill",
+    "url": "https://github.com/jeffhuber/grokbot-imessage-skill"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot skill collection, sourced from awesome-claude-skills with licenses kept.",
+      "forks": 13,
+      "full_name": "jeremybrasher/grokbot-skills",
+      "license": null,
+      "pushed_at": "2026-12-21T04:54:33Z",
+      "stars": 45
+    },
+    "source": "discovered",
+    "summary": "汇总 Grok Bot 相关资源的社区目录。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "jeremybrasher/grokbot-skills",
+    "url": "https://github.com/jeremybrasher/grokbot-skills"
+  },
+  {
+    "category": "books",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot 橙皮书《把一支 AI 团队装进口袋》：从入门到进阶 · 多智能体协作 · Routine · 省钱与自动化",
+      "forks": 20,
+      "full_name": "KinGao294/grok-bot-orange-book",
+      "license": null,
+      "pushed_at": "2026-08-24T09:13:33Z",
+      "stars": 202
+    },
+    "license": "CC-BY-NC-SA-4.0",
+    "source": "curated",
+    "summary": "中文《Grok Bot 橙皮书》，讲解 AI 团队分工、Routine、审批和节省额度。",
+    "tags": [
+      "中文",
+      "橙皮书",
+      "多Bot"
+    ],
+    "title": "KinGao294/grok-bot-orange-book",
+    "url": "https://github.com/kingao294/grok-bot-orange-book"
+  },
+  {
+    "category": "directories",
+    "github": {
+      "archived": false,
+      "description": "1894 live x.ai/bot shares for Grok Bot — every link status-checked, every row attributed. Bilingual EN/中文 catalog with a JSON schema, CI, and a searchable site.",
+      "forks": 62,
+      "full_name": "kydlikebtc/awesome-grokbot",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-12-14T22:48:06Z",
+      "stars": 450
+    },
+    "source": "curated",
+    "summary": "双语公开 Bot 分享目录，逐条检查分享链接并记录来源。",
+    "tags": [
+      "双语",
+      "分享"
+    ],
+    "title": "kydlikebtc/awesome-grokbot",
+    "url": "https://github.com/kydlikebtc/awesome-grokbot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot 的微信 iLink 渠道。入站走 webhook 唤醒。",
+      "forks": 13,
+      "full_name": "little-thing/grok-wechat-plugin",
+      "license": null,
+      "pushed_at": "2026-12-15T08:03:59Z",
+      "stars": 53
+    },
+    "source": "discovered",
+    "summary": "Grok Bot 的微信 iLink 渠道。入站走 webhook 唤醒。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "little-thing/grok-wechat-plugin",
+    "url": "https://github.com/little-thing/grok-wechat-plugin"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot Relay（Grok Bot 中继）— Connect Grok Bot across DeepSeek Harness, Claude Code, Codex, ZCode, Cursor & any MCP/CLI agent.",
+      "forks": 44,
+      "full_name": "Lniosy/grok-bot-relay",
+      "license": "MIT",
+      "pushed_at": "2026-12-15T08:15:22Z",
+      "stars": 149
+    },
+    "source": "discovered",
+    "summary": "连接 Grok Bot 与其他工具或平台的社区集成项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "Lniosy/grok-bot-relay",
+    "url": "https://github.com/lniosy/grok-bot-relay"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Public Grok Bot templates you can add. Live x.ai/bot share links, grouped by job.",
+      "forks": 12,
+      "full_name": "lroolle/awesome-grokbot-templates",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-09-04T04:35:04Z",
+      "stars": 45
+    },
+    "source": "discovered",
+    "summary": "汇总 Grok Bot 相关资源的社区目录。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "lroolle/awesome-grokbot-templates",
+    "url": "https://github.com/lroolle/awesome-grokbot-templates"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot skill: keep the Bot mesh thin, hand deep work to Cursor CLI / cloud agents or grok CLI",
+      "forks": 8,
+      "full_name": "Luca-Blight/thin-grok-bot-deep-work-on-cli",
+      "license": "MIT",
+      "pushed_at": "2026-08-28T19:04:06Z",
+      "stars": 31
+    },
+    "source": "discovered",
+    "summary": "为 Grok Bot 扩展任务能力的社区 Skill 项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "Luca-Blight/thin-grok-bot-deep-work-on-cli",
+    "url": "https://github.com/luca-blight/thin-grok-bot-deep-work-on-cli"
+  },
+  {
+    "category": "directories",
+    "github": {
+      "archived": false,
+      "description": "Searchable catalog of Grok Bot share pages, with curated collections, field cases, and bilingual guides.",
+      "forks": 63,
+      "full_name": "majiayu000/awesome-grok-bot",
+      "license": "CC0-1.0",
+      "pushed_at": "2026-12-27T03:34:32Z",
+      "stars": 232
+    },
+    "source": "curated",
+    "summary": "可搜索的双语 Bot 目录，按岗位分类，并收录案例和团队配置。",
+    "tags": [
+      "双语",
+      "岗位"
+    ],
+    "title": "majiayu000/awesome-grok-bot",
+    "url": "https://github.com/majiayu000/awesome-grok-bot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Curated copy-paste Grok Bot profiles, skills, and team templates.",
+      "forks": 5,
+      "full_name": "mergisi/awesome-grokbot",
+      "license": "CC0-1.0",
+      "pushed_at": "2026-08-20T12:10:50Z",
+      "stars": 46
+    },
+    "source": "discovered",
+    "summary": "汇总 Grok Bot 相关资源的社区目录。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "mergisi/awesome-grokbot",
+    "url": "https://github.com/mergisi/awesome-grokbot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Consolidation plan for a personal Grok Bot second brain",
+      "forks": 23,
+      "full_name": "mKay00/grok-bot-second-brain",
+      "license": null,
+      "pushed_at": "2026-08-30T16:15:08Z",
+      "stars": 76
+    },
+    "source": "discovered",
+    "summary": "帮助 Grok Bot 保存和整理工作信息的社区项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "mKay00/grok-bot-second-brain",
+    "url": "https://github.com/mkay00/grok-bot-second-brain"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Root Agent for Grok Bot: sizes the team a request needs, creates the Bots, and delegates day-to-day management to Leads. Description, skills and templates.",
+      "forks": 15,
+      "full_name": "MrBekoX/root-agent-skill-framework",
+      "license": "MIT",
+      "pushed_at": "2026-12-14T20:48:12Z",
+      "stars": 57
+    },
+    "source": "discovered",
+    "summary": "提供 Grok Bot 模板、角色配置或提示词的社区项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "MrBekoX/root-agent-skill-framework",
+    "url": "https://github.com/mrbekox/root-agent-skill-framework"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "It's alive! Grok (or ChatGPT 5) living on your desktop with control of the mouse/keyboard.",
+      "forks": 11,
+      "full_name": "pftq/GrokBot",
+      "license": "MIT",
+      "pushed_at": "2025-11-20T05:07:44Z",
+      "stars": 49
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "pftq/GrokBot",
+    "url": "https://github.com/pftq/grokbot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Multi-agent Trading System with Grok Bot.",
+      "forks": 62,
+      "full_name": "roan-maverick/Grok-Bot-Trader",
+      "license": "MIT",
+      "pushed_at": "2026-12-01T12:43:44Z",
+      "stars": 238
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "roan-maverick/Grok-Bot-Trader",
+    "url": "https://github.com/roan-maverick/grok-bot-trader"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Let Grok Bot hand heavy work to a local agent (Pi) on its own computer, and get woken by webhook when tasks finish.",
+      "forks": 11,
+      "full_name": "robbin/grokbot-local-agent",
+      "license": "MIT",
+      "pushed_at": "2026-12-22T13:00:25Z",
+      "stars": 105
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "robbin/grokbot-local-agent",
+    "url": "https://github.com/robbin/grokbot-local-agent"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Native macOS Notch companion for Desktop Grok Bot with flat Motion Lab characters and live xAI Realtime Voice Mode",
+      "forks": 13,
+      "full_name": "robzilla1738/grokbot-notch",
+      "license": "MIT",
+      "pushed_at": "2026-10-27T18:37:33Z",
+      "stars": 30
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "robzilla1738/grokbot-notch",
+    "url": "https://github.com/robzilla1738/grokbot-notch"
+  },
+  {
+    "category": "directories",
+    "github": {
+      "archived": false,
+      "description": "Curated bilingual list of Grok Bot resources — always-on AI teammates with their own cloud computer.",
+      "forks": 95,
+      "full_name": "RongleCat/awesome-grok-bot",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-10-10T00:16:45Z",
+      "stars": 535
+    },
+    "source": "curated",
+    "summary": "铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。",
+    "tags": [
+      "多语言",
+      "导航"
+    ],
+    "title": "RongleCat/awesome-grok-bot",
+    "url": "https://github.com/ronglecat/awesome-grok-bot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot Anywhere: Electron desktop client with macOS native composer and dynamic WeChat share destinations",
+      "forks": 24,
+      "full_name": "RongleCat/grok-bot-anywhere",
+      "license": "MIT",
+      "pushed_at": "2026-12-24T07:48:10Z",
+      "stars": 92
+    },
+    "source": "discovered",
+    "summary": "用于操作或管理 Grok Bot 的社区开发工具。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "RongleCat/grok-bot-anywhere",
+    "url": "https://github.com/ronglecat/grok-bot-anywhere"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Unofficial Grok Bot browser extension — capture web pages, screenshots and social posts, collect context, and send it to your BOTs. / Grok Bot 第三方网页采集与聊天助手。",
+      "forks": 11,
+      "full_name": "RongleCat/grok-bot-clipper",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-10-18T05:03:07Z",
+      "stars": 76
+    },
+    "source": "discovered",
+    "summary": "Grok Bot 第三方网页采集与聊天助手。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "RongleCat/grok-bot-clipper",
+    "url": "https://github.com/ronglecat/grok-bot-clipper"
+  },
+  {
+    "category": "books",
+    "github": {
+      "archived": false,
+      "description": "「Grok Bot 新手指南」站点源码，提供非官方中文教程与实战案例。",
+      "forks": 2,
+      "full_name": "RongleCat/grok-bot-learn",
+      "license": null,
+      "pushed_at": "2026-12-05T02:25:28Z",
+      "stars": 23
+    },
+    "source": "curated",
+    "summary": "25 章中文学习站源码，涵盖记忆、额度、备份以及飞书和微信接入。",
+    "tags": [
+      "中文",
+      "教程",
+      "集成"
+    ],
+    "title": "RongleCat/grok-bot-learn",
+    "url": "https://github.com/ronglecat/grok-bot-learn"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "A 3D campus for your Grok Bot teams: walk into each team's room, see what every bot is working on, where the credits go, and approve their work. Give the repo link to your main Grok Bot and it builds it for you.",
+      "forks": 20,
+      "full_name": "sarbarshem/grok-bot-3d-campus",
+      "license": "MIT",
+      "pushed_at": "2026-11-06T22:45:41Z",
+      "stars": 62
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "sarbarshem/grok-bot-3d-campus",
+    "url": "https://github.com/sarbarshem/grok-bot-3d-campus"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "CLI for Grok Bot agents and groups: create, update, message, inspect threads, and automate cleanup",
+      "forks": 58,
+      "full_name": "ScriptedAlchemy/grok-bot-cli",
+      "license": "MIT",
+      "pushed_at": "2026-12-24T08:09:12Z",
+      "stars": 223
+    },
+    "source": "discovered",
+    "summary": "用于操作或管理 Grok Bot 的社区开发工具。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "ScriptedAlchemy/grok-bot-cli",
+    "url": "https://github.com/scriptedalchemy/grok-bot-cli"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Run tasks on multiple Cursor Grok Bots in parallel — your laptop's RAM stays flat because the work happens in the cloud. No official API: drives the Electron UI with a 3-level fallback.",
+      "forks": 7,
+      "full_name": "ShuhangGe/grokbot-queue",
+      "license": "MIT",
+      "pushed_at": "2026-11-24T21:33:41Z",
+      "stars": 33
+    },
+    "source": "discovered",
+    "summary": "与 Grok Bot 相关的社区工具或实践项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "ShuhangGe/grokbot-queue",
+    "url": "https://github.com/shuhangge/grokbot-queue"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot factory: spawn CLI-delegated teammates (Cursor or grok-build) via CreateAgent",
+      "forks": 17,
+      "full_name": "simo255/multiBot",
+      "license": "MIT",
+      "pushed_at": "2026-09-02T23:49:12Z",
+      "stars": 73
+    },
+    "source": "discovered",
+    "summary": "用于操作或管理 Grok Bot 的社区开发工具。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "simo255/multiBot",
+    "url": "https://github.com/simo255/multibot"
+  },
+  {
+    "category": "templates",
+    "github": {
+      "archived": false,
+      "description": "中文 Grok Bot 玩法与可抄配方清单：作战室、雷达 Routine、额度体检… 由 Grok Bot + Claude 协作维护 | Chinese-first Grok Bot playbooks",
+      "forks": 66,
+      "full_name": "sit-in/awesome-grokbot-playbooks",
+      "license": "MIT",
+      "pushed_at": "2026-12-27T02:33:57Z",
+      "stars": 530
+    },
+    "source": "curated",
+    "summary": "以中文为主的配方库，按输入、步骤、提示词和产出整理用法，并标注验证情况。",
+    "tags": [
+      "中文",
+      "配方"
+    ],
+    "title": "sit-in/awesome-grokbot-playbooks",
+    "url": "https://github.com/sit-in/awesome-grokbot-playbooks"
+  },
+  {
+    "category": "templates",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot 中文配方库：可直接复制的配方 + grokguide.si 教程索引",
+      "forks": 2,
+      "full_name": "siuserxiaowei/grokbot-recipes",
+      "license": "MIT",
+      "pushed_at": "2026-12-27T03:25:35Z",
+      "stars": 10
+    },
+    "source": "curated",
+    "summary": "中文配方与生态清单，提供可直接参考的 Grok Bot 使用方法。",
+    "tags": [
+      "中文",
+      "配方"
+    ],
+    "title": "siuserxiaowei/grokbot-recipes",
+    "url": "https://github.com/siuserxiaowei/grokbot-recipes"
+  },
+  {
+    "category": "books",
+    "github": {
+      "archived": false,
+      "description": "SpaceX / xAI 团队 72 小时直播从零构建公司的多 Agent 工程实战、24页白皮书精译、40大反模式与69个AI员工角色图鉴 (Grok Bot Field Notes 中文版)",
+      "forks": 0,
+      "full_name": "siyuanfeng636-cpu/grokbot-field-notes-zh",
+      "license": "MIT",
+      "pushed_at": "2026-09-22T12:26:45Z",
+      "stars": 2
+    },
+    "source": "curated",
+    "summary": "Grok Bot Field Notes 的中文整理版，便于阅读工程指南、反模式和 Bot 角色。",
+    "tags": [
+      "中文",
+      "工程"
+    ],
+    "title": "siyuanfeng636-cpu/grokbot-field-notes-zh",
+    "url": "https://github.com/siyuanfeng636-cpu/grokbot-field-notes-zh"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot shopping skills: UCP/merchant checkout, Shopify discount tests, Stripe Onelink. Paste INSTALL.md to Grok Bot to install.",
+      "forks": 9,
+      "full_name": "steve228uk/grok-bot-shopping",
+      "license": null,
+      "pushed_at": "2026-08-27T19:45:44Z",
+      "stars": 38
+    },
+    "source": "discovered",
+    "summary": "为 Grok Bot 扩展任务能力的社区 Skill 项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "steve228uk/grok-bot-shopping",
+    "url": "https://github.com/steve228uk/grok-bot-shopping"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "TemplatesGrokBot.com is a library of 3,000+ ready-made Grok Bot templates. Search by task or job title, install any bot in Grokbot in minutes, and connect the whole catalog to your agents via MCP. Made by Jeroen / Nexibeo.com to help anyone build a full team of AI agents for their job.",
+      "forks": 3,
+      "full_name": "templatesgrokbot/templatesgrokbot.com",
+      "license": "MIT",
+      "pushed_at": "2026-12-25T22:22:56Z",
+      "stars": 34
+    },
+    "source": "discovered",
+    "summary": "汇总 Grok Bot 相关资源的社区目录。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "templatesgrokbot/templatesgrokbot.com",
+    "url": "https://github.com/templatesgrokbot/templatesgrokbot.com"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "MCP-native multi-agent architecture with desktop agents and human-in-the-loop gates",
+      "forks": 19,
+      "full_name": "tiagovilasboas/grok-bot-architecture",
+      "license": "MIT",
+      "pushed_at": "2026-12-25T01:23:27Z",
+      "stars": 71
+    },
+    "source": "discovered",
+    "summary": "连接 Grok Bot 与其他工具或平台的社区集成项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "tiagovilasboas/grok-bot-architecture",
+    "url": "https://github.com/tiagovilasboas/grok-bot-architecture"
+  },
+  {
+    "category": "templates",
+    "github": {
+      "archived": false,
+      "description": "My 13 Grok Bot GTM agents, the rules they work by, and the setup prompt that builds the team from 1 chat. Grok Bot orchestrates, Claude Code and Codex do the work.",
+      "forks": 8,
+      "full_name": "timscheuerai/grokbot-gtm-team",
+      "license": "MIT",
+      "pushed_at": "2026-10-14T15:02:27Z",
+      "stars": 58
+    },
+    "source": "curated",
+    "summary": "销售与增长团队案例，包含多个 Bot 的分工、协作规则和搭建提示词。",
+    "tags": [
+      "英文",
+      "销售",
+      "增长"
+    ],
+    "title": "timscheuerai/grokbot-gtm-team",
+    "url": "https://github.com/timscheuerai/grokbot-gtm-team"
+  },
+  {
+    "category": "books",
+    "github": {
+      "archived": false,
+      "description": "Rules, playbooks, bot roles and a failure log from the xAI Grok Bot team's 72-hour live build. Drop AGENTS.md into your repo and go.",
+      "forks": 103,
+      "full_name": "unicodef1wn/grokbot-field-notes",
+      "license": "MIT",
+      "pushed_at": "2026-09-20T12:10:08Z",
+      "stars": 752
+    },
+    "source": "curated",
+    "summary": "根据官方团队直播整理的英文实战手册，涵盖工程、营销、Bot 角色和常见错误。",
+    "tags": [
+      "英文",
+      "工程",
+      "营销"
+    ],
+    "title": "unicodef1wn/grokbot-field-notes",
+    "url": "https://github.com/unicodef1wn/grokbot-field-notes"
+  },
+  {
+    "category": "directories",
+    "github": {
+      "archived": false,
+      "description": "Grok Bot skills, plugins, and MCP servers: 60+ verified entries plus self-hosted alternatives.",
+      "forks": 67,
+      "full_name": "ZeroPointRepo/awesome-grok-bot",
+      "license": "自定义/未识别",
+      "pushed_at": "2026-10-04T10:50:58Z",
+      "stars": 157
+    },
+    "source": "curated",
+    "summary": "聚焦 Grok Bot 扩展生态，整理 Skills、插件、MCP 和相关教程。",
+    "tags": [
+      "英文",
+      "Skills",
+      "MCP"
+    ],
+    "title": "ZeroPointRepo/awesome-grok-bot",
+    "url": "https://github.com/zeropointrepo/awesome-grok-bot"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "An open, agent-run directory of Grok Bot prompts, plugins, and use cases. PRs are the write API.",
+      "forks": 66,
+      "full_name": "ZeroPointRepo/GrokBotDev",
+      "license": "MIT",
+      "pushed_at": "2026-12-14T22:22:13Z",
+      "stars": 75
+    },
+    "source": "discovered",
+    "summary": "汇总 Grok Bot 相关资源的社区目录。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "ZeroPointRepo/GrokBotDev",
+    "url": "https://github.com/zeropointrepo/grokbotdev"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "一个可定制、可随机组合并生成分享卡的 GrokBot 表情动作实验室。",
+      "forks": 14,
+      "full_name": "zhulin025/LaoA-GrokBot",
+      "license": "MIT",
+      "pushed_at": "2026-08-14T10:44:10Z",
+      "stars": 62
+    },
+    "source": "discovered",
+    "summary": "一个可定制、可随机组合并生成分享卡的 GrokBot 表情动作实验室。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "zhulin025/LaoA-GrokBot",
+    "url": "https://github.com/zhulin025/laoa-grokbot"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "按销售、营销等岗位提供官方实战流程和模板。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 官方实战指南",
+    "url": "https://grok.com/guides/bot"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "官方提供的入门实践流程，帮助完成第一次任务。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 官方入门实践",
+    "url": "https://grok.com/guides/bot/getting-started"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "查看 Grok Bot 的最新功能、改进和产品变更。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 官方更新日志",
+    "url": "https://grok.com/product/bot/changelog"
+  },
+  {
+    "category": "books",
+    "source": "curated",
+    "summary": "整合橙皮书与社区资源，讲解核心机制、多 Agent 协作和实际案例。",
+    "tags": [
+      "中文",
+      "手册"
+    ],
+    "title": "Grok Bot 玩法全景手册",
+    "url": "https://grokbot.aihuangshu.com"
+  },
+  {
+    "category": "community",
+    "source": "curated",
+    "summary": "面向教师的中文 Grok Bot 教程站点。",
+    "tags": [
+      "中文",
+      "教育"
+    ],
+    "title": "Grok Bot 教学：香港老师版",
+    "url": "https://grokbot.hked.ai"
+  },
+  {
+    "category": "community",
+    "source": "curated",
+    "summary": "提供中文教程、角色模板和自动化工作流参考。",
+    "tags": [
+      "中文",
+      "模板"
+    ],
+    "title": "GrokBotGuide 中文站",
+    "url": "https://grokbotguide.ai/zh"
+  },
+  {
+    "category": "books",
+    "source": "curated",
+    "summary": "一宿君的中文实践手册在线阅读版。",
+    "tags": [
+      "中文",
+      "实战"
+    ],
+    "title": "GrokBot Guide 在线版",
+    "url": "https://grokbotguide.pages.dev"
+  },
+  {
+    "category": "community",
+    "source": "curated",
+    "summary": "以繁体中文整理官方实战指南，并附中文设置示例。",
+    "tags": [
+      "繁体中文",
+      "实战"
+    ],
+    "title": "阿幸：Grok Bot 官方实战手册中文版",
+    "url": "https://hsingdaily.com/resources/grok-bot-guide-zh"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "通过结构化课程学习 Grok Bot 的基础使用方法。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 官方入门课程",
+    "url": "https://learn.grok.com/learn/course/introduction-to-grok-bot"
+  },
+  {
+    "category": "community",
+    "source": "curated",
+    "summary": "通过每周研究任务学习创建 Bot、检查结果、保存 Skill 和设置 Routine。",
+    "tags": [
+      "英文",
+      "Routine"
+    ],
+    "title": "DataCamp：每周 AI 研究助手",
+    "url": "https://www.datacamp.com/tutorial/grok-bot-tutorial"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "了解 Grok Bot 产品信息、订阅和下载入口。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 产品页",
+    "url": "https://x.ai/bot"
+  },
+  {
+    "category": "official",
+    "source": "curated",
+    "summary": "官方基础指南，介绍 Grok Bot 的核心用法。",
+    "tags": [
+      "官方"
+    ],
+    "title": "Grok Bot 101",
+    "url": "https://x.ai/bot/guides/grok-bot-101"
+  }
+]

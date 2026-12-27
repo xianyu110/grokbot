@@ -1,0 +1,75 @@
+name: Daily resource sync
+
+on:
+  schedule:
+    # 00:30 UTC = 09:30 JST = 08:30 Beijing
+    - cron: '30 0 * * *'
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: daily-resource-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests
+
+  sync:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests
+
+      - name: Sync, deduplicate and verify resources
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/sync_resources.py
+
+      - name: Create or update pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: chore/daily-sync
+          base: main
+          add-paths: |
+            data/
+            docs/awesome-index.md
+          commit-message: "docs: 每日同步 Grok Bot 教程与资源"
+          title: "docs: 每日同步 Grok Bot 教程与资源"
+          body: |
+            自动同步官方文档和 GitHub 资源，完成去重及链接检查。
+
+            - 有效资源：data/resources.json
+            - 失效链接：data/retired.json
+            - 分类索引：docs/awesome-index.md
+
+            请审核后合并。此工作流不会直接推送到 main。
+          delete-branch: true

@@ -7,6 +7,8 @@
 > 依据优先：[官方文档 docs.grok.com/grok-bot](https://docs.grok.com/grok-bot/overview)；资格与价格以 [x.ai/bot](https://x.ai/bot) / App 内账单为准  
 > 截图来源：Flavio Copes 实机教程、awesome-grok-bot 公开实录、官方文档页；截图已收录于本仓库 `docs/assets/`
 
+> 教程资源库：[Grok Bot 教程与资源索引](awesome-index.md)（每日自动同步官方文档、精选教程和社区项目）
+
 ---
 
 ![封面](assets/grok-bot-guide-cover-2026.png)
