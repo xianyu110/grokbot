@@ -7,6 +7,8 @@
 > 依据优先：[官方文档 docs.grok.com/grok-bot](https://docs.grok.com/grok-bot/overview)；资格与价格以 [x.ai/bot](https://x.ai/bot) / App 内账单为准  
 > 截图来源：Flavio Copes 实机教程、awesome-grok-bot 公开实录、官方文档页；截图已收录于本仓库 `docs/assets/`
 
+> 教程资源库：[Grok Bot 教程与资源索引](docs/awesome-index.md)（每日自动同步官方文档、精选教程和社区项目）
+
 ---
 
 ![封面](docs/assets/grok-bot-guide-cover-2026.png)
@@ -886,3 +888,18 @@ Teach a task 可用时可以（约 10 分钟上限）。
 - 正文为学习整理与翻译，**不代表** xAI / X / 原作者立场；价格、额度、地区可用性以官方与 App 内为准。
 - 涉及账号、支付、隐私删除、外联发送等操作：自行承担风险，保留人工审批。
 - 原作者与源链接均保留在各篇文首。
+
+## 资源索引自动同步
+
+[Grok Bot 教程与资源索引](docs/awesome-index.md)每天 09:30（日本时间 JST，北京时间 08:30）自动同步。工作流会抓取官方文档和 GitHub 仓库信息、去重并检查链接，有变更时自动创建或更新 PR，审核后合并。
+
+手动运行：打开 [Daily resource sync](https://github.com/xianyu110/grokbot/actions/workflows/daily-sync.yml)，选择 **Run workflow**，分支选择 main。
+
+本地运行（仅需 Python 3.10+ 标准库）：
+
+```bash
+python3 -m unittest discover -s tests
+python3 scripts/sync_resources.py
+```
+
+需要新增或调整精选资源时，编辑 data/sources.json。
