@@ -1,0 +1,6 @@
+# 使用同步脚本生成的自定义资源目录页面，避免与 Markdown 目录冲突。
+defaults:
+  - scope:
+      path: awesome-index.md
+    values:
+      permalink: /awesome-index-markdown.html

@@ -7,7 +7,27 @@
 > 依据优先：[官方文档 docs.grok.com/grok-bot](https://docs.grok.com/grok-bot/overview)；资格与价格以 [x.ai/bot](https://x.ai/bot) / App 内账单为准  
 > 截图来源：Flavio Copes 实机教程、awesome-grok-bot 公开实录、官方文档页；截图已收录于本仓库 `docs/assets/`
 
-> 教程资源库：[Grok Bot 教程与资源索引](docs/awesome-index.md)（每日自动同步官方文档、精选教程和社区项目）
+<!-- AUTO-SYNC:START -->
+## 自动同步的 Grok Bot 教程资源库
+
+![每日自动同步](https://img.shields.io/badge/%E6%AF%8F%E6%97%A5%E8%87%AA%E5%8A%A8%E5%90%8C%E6%AD%A5-09%3A30%20JST-22d3ee)
+
+当前收录 **117** 条有效资源：官方文档与指南 **53** 条 · 精选 GitHub 仓库 **16** 个 · 自动发现仓库 **40** 个 · 社区网站 **8** 个。
+
+每天 09:30（日本时间 JST，北京时间 08:30）自动同步、去重并检查链接，有变更时直接更新本页和在线网站。
+
+[完整资源目录](docs/awesome-index.md) · [在线资源目录](https://grokbotai.asia/awesome-index.html)
+
+| 精选资源 | Stars | 最后更新（JST） | 简介 |
+| --- | ---: | --- | --- |
+| [Grok Bot 概览](https://docs.grok.com/grok-bot/overview) | — | — | 介绍 Grok Bot 的基本能力，以及 Bot 共享的持久云端电脑。 |
+| [KinGao294/grok-bot-orange-book](https://github.com/kingao294/grok-bot-orange-book) | 202 | 2026-08-24 | 中文《Grok Bot 橙皮书》，讲解 AI 团队分工、Routine、审批和节省额度。 |
+| [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes) | 752 | 2026-09-20 | 根据官方团队直播整理的英文实战手册，涵盖工程、营销、Bot 角色和常见错误。 |
+| [sit-in/awesome-grokbot-playbooks](https://github.com/sit-in/awesome-grokbot-playbooks) | 530 | 2026-12-27 | 以中文为主的配方库，按输入、步骤、提示词和产出整理用法，并标注验证情况。 |
+| [RongleCat/awesome-grok-bot](https://github.com/ronglecat/awesome-grok-bot) | 535 | 2026-10-10 | 铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。 |
+| [RongleCat/grok-bot-learn](https://github.com/ronglecat/grok-bot-learn) | 23 | 2026-12-05 | 25 章中文学习站源码，涵盖记忆、额度、备份以及飞书和微信接入。 |
+| [AIPMAndy/grok-bot-handbook](https://github.com/aipmandy/grok-bot-handbook) | 8 | 2026-12-19 | 带练习验收的中文系统教程，包含任务指令、故障诊断和七天上手计划。 |
+<!-- AUTO-SYNC:END -->
 
 ---
 
@@ -891,7 +911,7 @@ Teach a task 可用时可以（约 10 分钟上限）。
 
 ## 资源索引自动同步
 
-[Grok Bot 教程与资源索引](docs/awesome-index.md)每天 09:30（日本时间 JST，北京时间 08:30）自动同步。工作流会抓取官方文档和 GitHub 仓库信息、去重并检查链接，有变更时自动创建或更新 PR，审核后合并。
+[Grok Bot 教程与资源索引](docs/awesome-index.md)每天 09:30（日本时间 JST，北京时间 08:30）自动同步。工作流会抓取官方文档和 GitHub 仓库信息、去重并检查链接，有变更时自动提交到 main 并更新在线网站。
 
 手动运行：打开 [Daily resource sync](https://github.com/xianyu110/grokbot/actions/workflows/daily-sync.yml)，选择 **Run workflow**，分支选择 main。
 

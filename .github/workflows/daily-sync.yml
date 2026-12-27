@@ -10,7 +10,7 @@ on:
 
 permissions:
   contents: write
-  pull-requests: write
+  pages: write
 
 concurrency:
   group: daily-resource-sync-${{ github.ref }}
@@ -53,23 +53,59 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/sync_resources.py
 
-      - name: Create or update pull request
-        uses: peter-evans/create-pull-request@v7
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          branch: chore/daily-sync
-          base: main
-          add-paths: |
-            data/
-            docs/awesome-index.md
-          commit-message: "docs: 每日同步 Grok Bot 教程与资源"
-          title: "docs: 每日同步 Grok Bot 教程与资源"
-          body: |
-            自动同步官方文档和 GitHub 资源，完成去重及链接检查。
+      - name: Commit and push changes to main
+        run: |
+          set -euo pipefail
+          if [ -n "$(git status --porcelain -- data/ docs/ README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -- data/ docs/ README.md
+            git commit -m "chore: daily sync grok bot resources"
+            if ! git push origin main; then
+              git pull --rebase origin main
+              git push origin main
+            fi
+          else
+            echo "No resource changes; skipping commit."
+          fi
 
-            - 有效资源：data/resources.json
-            - 失效链接：data/retired.json
-            - 分类索引：docs/awesome-index.md
-
-            请审核后合并。此工作流不会直接推送到 main。
-          delete-branch: true
+      - name: Ensure GitHub Pages is up to date
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          mode=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)
+          if [ "$mode" != "legacy" ]; then
+            echo "::error::GitHub Pages is configured as '$mode', but this workflow expects branch publishing (legacy)."
+            exit 1
+          fi
+          head=$(git rev-parse HEAD)
+          latest=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.commit + " " + .status')
+          echo "Current commit: $head"
+          echo "Latest Pages build: $latest"
+          if [ "$latest" = "$head built" ]; then
+            echo "GitHub Pages is already up to date."
+            exit 0
+          fi
+          case "$latest" in
+            "$head queued"|"$head building")
+              echo "GitHub Pages build is already in progress."
+              ;;
+            *)
+              gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds"
+              ;;
+          esac
+          for attempt in $(seq 1 30); do
+            sleep 10
+            latest=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq '.commit + " " + .status')
+            echo "Latest Pages build: $latest"
+            if [ "$latest" = "$head built" ]; then
+              exit 0
+            fi
+            if [ "$latest" = "$head errored" ]; then
+              echo "::error::GitHub Pages build failed."
+              exit 1
+            fi
+          done
+          echo "::error::Timed out waiting for GitHub Pages to publish $head."
+          exit 1

@@ -522,6 +522,371 @@ def render_markdown(resources: list[dict], retired: list[dict]) -> str:
     return "\n".join(lines)
 
 
+START_MARKER = "<!-- AUTO-SYNC:START -->"
+END_MARKER = "<!-- AUTO-SYNC:END -->"
+
+FEATURED_URLS = [
+    "https://docs.grok.com/grok-bot/overview",
+    "https://github.com/kingao294/grok-bot-orange-book",
+    "https://github.com/unicodef1wn/grokbot-field-notes",
+    "https://github.com/sit-in/awesome-grokbot-playbooks",
+    "https://github.com/ronglecat/awesome-grok-bot",
+    "https://github.com/ronglecat/grok-bot-learn",
+    "https://github.com/aipmandy/grok-bot-handbook",
+]
+
+
+def resource_counts(resources: list[dict]) -> dict[str, int]:
+    counts = {
+        "total": len(resources),
+        "official": 0,
+        "curated": 0,
+        "discovered": 0,
+        "community": 0,
+    }
+    for entry in resources:
+        if entry.get("category") == "official":
+            counts["official"] += 1
+        elif entry.get("source") == "discovered":
+            counts["discovered"] += 1
+        elif github_repo(entry["url"]):
+            counts["curated"] += 1
+        else:
+            counts["community"] += 1
+    return counts
+
+
+def featured_resources(resources: list[dict], limit: int = 7) -> list[dict]:
+    by_url = {entry["url"]: entry for entry in resources}
+    selected = [by_url[url] for url in FEATURED_URLS if url in by_url]
+    for entry in sorted(resources, key=catalog_order):
+        if len(selected) >= limit:
+            break
+        if entry.get("source") == "curated" and entry not in selected:
+            selected.append(entry)
+    return selected[:limit]
+
+
+def resource_fields(entry: dict) -> tuple[str, str, str]:
+    gh = entry.get("github") or {}
+    stars = str(gh["stars"]) if gh.get("stars") is not None else "—"
+    updated = local_date(gh.get("pushed_at"))
+    if github_repo(entry["url"]):
+        license_name = gh.get("license")
+        if not license_name or license_name == "自定义/未识别":
+            license_name = entry.get("license") or license_name or "未声明"
+    else:
+        license_name = entry.get("license") or "—"
+    return stars, updated, str(license_name)
+
+
+def render_summary(resources: list[dict], guide: bool = False) -> str:
+    c = resource_counts(resources)
+    if guide:
+        links = "[完整资源目录](https://grokbotai.asia/awesome-index.html) · [Markdown 目录](https://github.com/xianyu110/grokbot/blob/main/docs/awesome-index.md)"
+    else:
+        links = "[完整资源目录](docs/awesome-index.md) · [在线资源目录](https://grokbotai.asia/awesome-index.html)"
+    lines = [
+        "## 自动同步的 Grok Bot 教程资源库",
+        "",
+        "![每日自动同步](https://img.shields.io/badge/%E6%AF%8F%E6%97%A5%E8%87%AA%E5%8A%A8%E5%90%8C%E6%AD%A5-09%3A30%20JST-22d3ee)",
+        "",
+        f"当前收录 **{c['total']}** 条有效资源：官方文档与指南 **{c['official']}** 条 · 精选 GitHub 仓库 **{c['curated']}** 个 · 自动发现仓库 **{c['discovered']}** 个 · 社区网站 **{c['community']}** 个。",
+        "",
+        "每天 09:30（日本时间 JST，北京时间 08:30）自动同步、去重并检查链接，有变更时直接更新本页和在线网站。",
+        "",
+        links,
+        "",
+        "| 精选资源 | Stars | 最后更新（JST） | 简介 |",
+        "| --- | ---: | --- | --- |",
+    ]
+    for entry in featured_resources(resources):
+        stars, updated, _ = resource_fields(entry)
+        lines.append(f"| {link(entry)} | {stars} | {updated} | {md(entry.get('summary', ''))} |")
+    return chr(10).join(lines)
+
+
+def h(value) -> str:
+    return html.escape(str(value if value is not None else ""), quote=True)
+
+
+def stats_html(resources: list[dict]) -> str:
+    c = resource_counts(resources)
+    items = [
+        (c["total"], "有效资源"),
+        (c["official"], "官方文档与指南"),
+        (c["curated"], "精选 GitHub 仓库"),
+        (c["discovered"], "自动发现仓库"),
+        (c["community"], "社区网站"),
+    ]
+    return '<div class="sync-stats">' + "".join(
+        f'<div class="sync-stat"><strong>{count}</strong><span>{label}</span></div>'
+        for count, label in items
+    ) + "</div>"
+
+
+SHARED_SYNC_CSS = """
+.sync-stats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0}
+.sync-stat{background:rgba(59,130,246,.08);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.sync-stat strong{display:block;color:var(--cyan);font-size:26px;line-height:1.25}
+.sync-stat span{display:block;color:var(--muted);font-size:13px}
+.sync-home{grid-column:1/-1;border:1px solid var(--line);border-radius:24px;padding:22px 26px;background:linear-gradient(180deg,#111827,#0b1220)}
+.sync-home h2{margin:4px 0 8px;font-size:1.45rem;line-height:1.3}
+.sync-home p{margin:0;color:var(--muted)}
+.sync-home .sync-label{color:var(--cyan);font-size:13px;font-weight:700}
+.sync-featured{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.sync-featured a{display:block;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:rgba(18,26,46,.72);overflow-wrap:anywhere}
+.sync-featured a:hover{border-color:var(--blue);text-decoration:none}
+.sync-featured strong{display:block;font-size:14px}
+.sync-featured span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+@media(max-width:760px){
+ .sync-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .sync-stat:first-child{grid-column:1/-1}
+ .sync-featured{grid-template-columns:1fr}
+ .sync-home{padding:18px 16px}
+}
+"""
+
+
+def render_home(resources: list[dict]) -> str:
+    c = resource_counts(resources)
+    cards = []
+    for entry in featured_resources(resources, limit=6):
+        stars, updated, _ = resource_fields(entry)
+        meta = f"★ {stars} · 更新于 {updated}" if stars != "—" else "官方文档"
+        if stars == "—" and entry.get("category") != "official":
+            meta = CATEGORIES.get(entry.get("category"), "社区资源")
+        cards.append(
+            f'<a href="{h(entry["url"])}" target="_blank" rel="noopener">'
+            f'<strong>{h(entry.get("title") or entry["url"])}</strong>'
+            f'<span>{h(entry.get("summary", ""))}</span><span>{h(meta)}</span></a>'
+        )
+    return (
+        f"<style>{SHARED_SYNC_CSS}</style>" + chr(10)
+        + '<section class="sync-home" id="auto-sync-resources">' + chr(10)
+        + '<p class="sync-label">每日自动同步 · 自动去重 · 链接检查</p>' + chr(10)
+        + "<h2>Grok Bot 教程与资源库</h2>" + chr(10)
+        + "<p>每天 09:30（日本时间 JST）汇总官方文档、精选教程和社区项目。</p>" + chr(10)
+        + stats_html(resources) + chr(10)
+        + '<div class="sync-featured">' + "".join(cards) + "</div>" + chr(10)
+        + f'<div class="cta"><a class="btn primary" href="awesome-index.html">浏览全部 {c["total"]} 条资源</a>'
+        + '<a class="btn" href="https://github.com/xianyu110/grokbot/blob/main/docs/awesome-index.md" target="_blank" rel="noopener">GitHub Markdown 目录</a></div>' + chr(10)
+        + "</section>"
+    )
+
+
+def render_catalog_html(resources: list[dict], retired: list[dict], homepage: str = "") -> str:
+    base_css = ""
+    start = homepage.find("<style>")
+    end = homepage.find("</style>", start + 7) if start >= 0 else -1
+    if start >= 0 and end >= 0:
+        base_css = homepage[start + 7:end]
+
+    nav = []
+    filters = [f'<button type="button" class="filter active" data-filter="all" aria-pressed="true">全部（{len(resources)}）</button>']
+    sections = []
+    for category, title in CATEGORIES.items():
+        items = sorted((r for r in resources if r.get("category") == category), key=catalog_order)
+        nav.append(f'<li><a href="#{category}">{h(title)}（{len(items)}）</a></li>')
+        filters.append(
+            f'<button type="button" class="filter" data-filter="{category}" aria-pressed="false">{h(title)}（{len(items)}）</button>'
+        )
+        cards = []
+        for entry in items:
+            stars, updated, license_name = resource_fields(entry)
+            gh = entry.get("github") or {}
+            summary = entry.get("summary", "")
+            original = ""
+            if entry.get("source") == "discovered" and gh.get("description"):
+                desc = gh["description"]
+                duplicate = summary == desc or (summary.endswith("…") and desc.startswith(summary[:-1]))
+                if not duplicate:
+                    if len(desc) > 180:
+                        desc = desc[:179].rstrip() + "…"
+                    original = f'<p class="original">原文简介：{h(desc)}</p>'
+            tags = "".join(f'<span class="tag">{h(tag)}</span>' for tag in entry.get("tags", []))
+            metadata = []
+            if github_repo(entry["url"]):
+                metadata.extend([f"★ {h(stars)} Stars", f"最后更新：{h(updated)}", f"许可证：{h(license_name)}"])
+            if gh.get("archived"):
+                metadata.append("仓库已归档")
+            meta_html = '<div class="resource-meta">' + "".join(f"<span>{m}</span>" for m in metadata) + "</div>" if metadata else ""
+            search = " ".join([
+                str(entry.get("title") or ""), str(summary), str(entry["url"]),
+                str(gh.get("description") or ""), " ".join(str(t) for t in entry.get("tags", [])), title,
+            ]).lower()
+            cards.append(
+                f'<article class="resource" data-search="{h(search)}">'
+                f'<h3><a href="{h(entry["url"])}" target="_blank" rel="noopener">{h(entry.get("title") or entry["url"])}</a></h3>'
+                f"<p>{h(summary)}</p>{original}<div class=\"tags\">{tags}</div>{meta_html}</article>"
+            )
+        empty = '<p class="empty-category">暂无资源。</p>' if not items else ""
+        sections.append(
+            f'<section class="category" id="{category}" data-category="{category}">'
+            f'<h2>{h(title)} <span class="badge">{len(items)}</span></h2>'
+            f'{empty}<div class="resources">' + chr(10).join(cards) + "</div></section>"
+        )
+
+    css = """
+.catalog-main{min-width:0}
+.catalog-tools{background:rgba(18,26,46,.72);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:24px}
+#resource-search{width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--text);font:inherit}
+#resource-search:focus{outline:2px solid var(--blue);outline-offset:1px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.filter{cursor:pointer;border:1px solid var(--line);border-radius:999px;padding:6px 12px;background:var(--card);color:var(--muted);font:inherit;font-size:13px}
+.filter.active{background:var(--blue);border-color:var(--blue);color:#fff}
+#result-count{color:var(--muted);font-size:13px;margin:10px 0 0}
+.category{scroll-margin-top:20px;margin-bottom:32px}
+.category h2{font-size:1.4rem;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+.resources{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.resource{display:flex;flex-direction:column;min-width:0;padding:18px;border:1px solid var(--line);border-radius:var(--radius);background:rgba(18,26,46,.72);overflow-wrap:anywhere}
+.resource h3{font-size:16px;line-height:1.45;margin:0 0 10px}
+.resource p{font-size:14.5px;color:#d5deed;margin:0 0 10px}
+.resource .original{font-size:13px;color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tag{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:1px 8px}
+.resource-meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:12.5px;color:var(--muted)}
+.catalog-note,.empty-category,#no-results{color:var(--muted);font-size:14px}
+[hidden]{display:none!important}
+@media(max-width:700px){.resources{grid-template-columns:1fr}}
+"""
+    script = """
+(function () {
+  const input = document.getElementById('resource-search');
+  const buttons = Array.from(document.querySelectorAll('.filter'));
+  const sections = Array.from(document.querySelectorAll('.category'));
+  let category = 'all';
+  function apply() {
+    const terms = input.value.trim().toLowerCase().split(' ').filter(Boolean);
+    let total = 0;
+    sections.forEach(function (section) {
+      let visible = 0;
+      section.querySelectorAll('.resource').forEach(function (card) {
+        const text = card.getAttribute('data-search') || '';
+        const show = (category === 'all' || section.dataset.category === category) &&
+          terms.every(function (term) { return text.includes(term); });
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      section.hidden = visible === 0 && (category !== 'all' || terms.length > 0);
+      total += visible;
+    });
+    document.getElementById('result-count').textContent = '显示 ' + total + ' 条资源';
+    document.getElementById('no-results').hidden = total !== 0;
+  }
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      category = button.dataset.filter;
+      buttons.forEach(function (other) {
+        const active = other === button;
+        other.classList.toggle('active', active);
+        other.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      apply();
+    });
+  });
+  document.querySelectorAll('.toc a[href^="#"]').forEach(function (anchor) {
+    anchor.addEventListener('click', function () {
+      input.value = '';
+      buttons[0].click();
+    });
+  });
+  input.addEventListener('input', apply);
+})();
+"""
+    nl = chr(10)
+    return nl.join([
+        "<!DOCTYPE html>",
+        '<html lang="zh-Hans">',
+        "<head>",
+        '<meta charset="utf-8"/>',
+        '<meta name="viewport" content="width=device-width, initial-scale=1"/>',
+        "<title>Grok Bot 教程与资源索引</title>",
+        '<meta name="description" content="每日自动同步并去重的 Grok Bot 官方文档、精选教程和社区资源目录。"/>',
+        f"<style>{base_css}{SHARED_SYNC_CSS}{css}</style>",
+        "</head>",
+        "<body>",
+        '<main class="wrap">',
+        '<section class="hero"><div class="hero-meta">',
+        '<div class="eyebrow">每日自动同步 · 09:30 JST</div>',
+        "<h1>Grok Bot 教程与资源索引</h1>",
+        "<p>汇总官方文档、精选教程和社区项目。每天自动同步、去重并检查链接。</p>",
+        stats_html(resources),
+        '<div class="cta"><a class="btn primary" href="index.html">返回主指南</a>'
+        '<a class="btn" href="guide.html">Markdown 指南</a>'
+        '<a class="btn" href="https://github.com/xianyu110/grokbot" target="_blank" rel="noopener">GitHub 仓库</a></div>',
+        "</div></section>",
+        '<aside class="toc"><p class="toc-title">资源分类</p><ul>',
+        '<li><a href="index.html">← 返回主指南</a></li>',
+        *nav,
+        "</ul></aside>",
+        '<div class="catalog-main">',
+        '<div class="catalog-tools">',
+        '<label for="resource-search">搜索资源</label>',
+        '<input id="resource-search" type="search" placeholder="输入关键词，例如：橙皮书、MCP、Routine" autocomplete="off"/>',
+        '<div class="filters" role="group" aria-label="按分类筛选">' + "".join(filters) + "</div>",
+        f'<p id="result-count" aria-live="polite">显示 {len(resources)} 条资源</p>',
+        "</div>",
+        *sections,
+        '<p id="no-results"' + (" hidden" if resources else "") + ">没有找到匹配的资源，请尝试其他关键词。</p>",
+        f'<p class="catalog-note">已归档 {len(retired)} 条失效链接。自动发现的仓库未逐一实测；使用第三方内容前请查看原项目许可证。</p>',
+        "</div>",
+        '<p class="footer">站点由每日同步任务生成 · <a href="https://github.com/xianyu110/grokbot">xianyu110/grokbot</a></p>',
+        "</main>",
+        f"<script>{script}</script>",
+        "</body>",
+        "</html>",
+        "",
+    ])
+
+
+def replace_managed_block(text: str, content: str, kind: str) -> str:
+    """Replace only the managed block, or insert it near the top."""
+    starts = text.count(START_MARKER)
+    ends = text.count(END_MARKER)
+    block = START_MARKER + chr(10) + content + chr(10) + END_MARKER
+    if starts or ends:
+        if starts != 1 or ends != 1 or text.index(START_MARKER) > text.index(END_MARKER):
+            raise RuntimeError("自动同步标记缺失、重复或顺序错误，未修改文件。")
+        start = text.index(START_MARKER)
+        end = text.index(END_MARKER) + len(END_MARKER)
+        return text[:start] + block + text[end:]
+
+    nl = chr(10)
+    if kind == "html":
+        anchor = "  </section>" + nl + '  <aside class="toc">'
+        if anchor not in text:
+            raise RuntimeError("无法在 docs/index.html 中找到资源库插入位置。")
+        return text.replace(anchor, "  </section>" + nl + block + nl + '  <aside class="toc">', 1)
+
+    lines = text.splitlines(keepends=True)
+    for i, line in enumerate(lines):
+        if line.startswith("> 教程资源库："):
+            lines[i] = block + nl
+            return "".join(lines)
+        if line.strip() == "---":
+            lines.insert(i, block + nl + nl)
+            return "".join(lines)
+    raise RuntimeError("无法在 Markdown 文档中找到资源库插入位置。")
+
+
+def presentation_outputs(root: Path, resources: list[dict], retired: list[dict]) -> dict[Path, str]:
+    outputs = {}
+    readme = root / "README.md"
+    guide = root / "docs" / "guide.md"
+    home = root / "docs" / "index.html"
+    if readme.exists():
+        outputs[readme] = replace_managed_block(readme.read_text(encoding="utf-8"), render_summary(resources), "markdown")
+    if guide.exists():
+        outputs[guide] = replace_managed_block(guide.read_text(encoding="utf-8"), render_summary(resources, guide=True), "markdown")
+    homepage = ""
+    if home.exists():
+        homepage = home.read_text(encoding="utf-8")
+        outputs[home] = replace_managed_block(homepage, render_home(resources), "html")
+    outputs[root / "docs" / "awesome-index.html"] = render_catalog_html(resources, retired, homepage)
+    return outputs
+
+
 def discover(config: dict) -> tuple[dict[str, dict], bool]:
     found: dict[str, dict] = {}
     success = True
@@ -730,6 +1095,7 @@ def sync(root: Path = ROOT, today: str | None = None) -> tuple[list[dict], list[
         data_dir / "retired.json": dump_json(retired),
         root / "docs" / "awesome-index.md": render_markdown(active, retired),
     }
+    outputs.update(presentation_outputs(root, active, retired))
     for path, content in outputs.items():
         path.parent.mkdir(parents=True, exist_ok=True)
         if not path.exists() or path.read_text(encoding="utf-8") != content:

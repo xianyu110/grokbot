@@ -245,5 +245,96 @@ class MarkdownTests(unittest.TestCase):
         self.assertEqual(rendered, sync.render_markdown(copy.deepcopy([entry]), []))
 
 
+
+class PresentationTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        (self.root / "docs").mkdir()
+        nl = chr(10)
+        self.readme = nl.join([
+            "# 主指南", "", "> 教程资源库：[旧入口](docs/awesome-index.md)", "",
+            "---", "", "## 1. 10 分钟上手", "", "保留原有内容。", "",
+            "## 18. 附录：来源与图床链接", "",
+        ])
+        (self.root / "README.md").write_text(self.readme, encoding="utf-8")
+        (self.root / "docs/guide.md").write_text(self.readme, encoding="utf-8")
+        self.home = nl.join([
+            "<html><head><style>body{color:white}</style></head><body>",
+            '  <section class="hero">主指南</section>',
+            '  <aside class="toc">目录</aside>',
+            "<article>原有章节</article></body></html>", "",
+        ])
+        # Match the homepage structure used by the site.
+        self.home = self.home.replace(
+            '  <section class="hero">主指南</section>',
+            '  <section class="hero">主指南' + nl + "  </section>",
+        )
+        (self.root / "docs/index.html").write_text(self.home, encoding="utf-8")
+        self.resources = [
+            sync.discovered_entry(repo("KinGao294/grok-bot-orange-book", stars=202)),
+            {
+                "url": "https://docs.grok.com/grok-bot/overview",
+                "title": "官方概览",
+                "summary": "官方文档",
+                "category": "official",
+                "source": "curated",
+            },
+        ]
+        self.resources[0]["source"] = "curated"
+
+    def write_outputs(self):
+        outputs = sync.presentation_outputs(self.root, self.resources, [])
+        for path, content in outputs.items():
+            path.write_text(content, encoding="utf-8")
+        return outputs
+
+    def test_readme_block_updates_and_preserves_content(self):
+        self.write_outputs()
+        first = (self.root / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(first.count(sync.START_MARKER), 1)
+        self.assertEqual(first.count(sync.END_MARKER), 1)
+        self.assertIn("当前收录 **2** 条有效资源", first)
+        self.assertIn("| 202 | 2026-12-27 |", first)
+        self.assertIn("(docs/awesome-index.md)", first)
+        self.assertIn("https://grokbotai.asia/awesome-index.html", first)
+        self.assertTrue(first.startswith("# 主指南"))
+        self.assertTrue(first.endswith(self.readme[self.readme.index("---"):]))
+
+        self.resources[0]["github"]["stars"] = 250
+        self.write_outputs()
+        second = (self.root / "README.md").read_text(encoding="utf-8")
+        self.assertIn("| 250 | 2026-12-27 |", second)
+        self.assertNotIn("| 202 |", second)
+        self.assertEqual(second.count(sync.START_MARKER), 1)
+        self.assertEqual(self.write_outputs()[self.root / "README.md"], second)
+
+        home = (self.root / "docs/index.html").read_text(encoding="utf-8")
+        self.assertIn("浏览全部 2 条资源", home)
+        self.assertIn("<article>原有章节</article>", home)
+        self.assertIn("当前收录 **2**", (self.root / "docs/guide.md").read_text(encoding="utf-8"))
+
+    def test_invalid_markers_fail_without_overwriting(self):
+        broken = "# 主指南" + chr(10) + sync.START_MARKER + chr(10) + "保留内容"
+        with self.assertRaises(RuntimeError):
+            sync.replace_managed_block(broken, "新内容", "markdown")
+
+    def test_catalog_html_generation(self):
+        self.resources[0]["summary"] = '<script>alert("x")</script>'
+        outputs = self.write_outputs()
+        page = outputs[self.root / "docs/awesome-index.html"]
+        self.assertIn("body{color:white}", page)
+        self.assertIn('href="index.html"', page)
+        self.assertIn('id="resource-search"', page)
+        self.assertIn('data-filter="official"', page)
+        self.assertIn("★ 202 Stars", page)
+        self.assertIn("2026-12-27", page)
+        self.assertIn("&lt;script&gt;", page)
+        self.assertNotIn('<script>alert("x")</script>', page)
+        for title in sync.CATEGORIES.values():
+            self.assertIn(title, page)
+        self.assertEqual(page, sync.presentation_outputs(self.root, self.resources, [])[self.root / "docs/awesome-index.html"])
+
 if __name__ == "__main__":
     unittest.main()
