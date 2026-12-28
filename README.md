@@ -22,9 +22,9 @@
 | --- | ---: | --- | --- |
 | [Grok Bot 概览](https://docs.grok.com/grok-bot/overview) | — | — | 介绍 Grok Bot 的基本能力，以及 Bot 共享的持久云端电脑。 |
 | [KinGao294/grok-bot-orange-book](https://github.com/kingao294/grok-bot-orange-book) | 202 | 2026-08-24 | 中文《Grok Bot 橙皮书》，讲解 AI 团队分工、Routine、审批和节省额度。 |
-| [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes) | 752 | 2026-09-20 | 根据官方团队直播整理的英文实战手册，涵盖工程、营销、Bot 角色和常见错误。 |
-| [sit-in/awesome-grokbot-playbooks](https://github.com/sit-in/awesome-grokbot-playbooks) | 530 | 2026-12-27 | 以中文为主的配方库，按输入、步骤、提示词和产出整理用法，并标注验证情况。 |
-| [RongleCat/awesome-grok-bot](https://github.com/ronglecat/awesome-grok-bot) | 535 | 2026-10-10 | 铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。 |
+| [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes) | 753 | 2026-09-20 | 根据官方团队直播整理的英文实战手册，涵盖工程、营销、Bot 角色和常见错误。 |
+| [sit-in/awesome-grokbot-playbooks](https://github.com/sit-in/awesome-grokbot-playbooks) | 531 | 2026-12-28 | 以中文为主的配方库，按输入、步骤、提示词和产出整理用法，并标注验证情况。 |
+| [RongleCat/awesome-grok-bot](https://github.com/ronglecat/awesome-grok-bot) | 536 | 2026-10-10 | 铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。 |
 | [RongleCat/grok-bot-learn](https://github.com/ronglecat/grok-bot-learn) | 23 | 2026-12-05 | 25 章中文学习站源码，涵盖记忆、额度、备份以及飞书和微信接入。 |
 | [AIPMAndy/grok-bot-handbook](https://github.com/aipmandy/grok-bot-handbook) | 8 | 2026-12-19 | 带练习验收的中文系统教程，包含任务指令、故障诊断和七天上手计划。 |
 <!-- AUTO-SYNC:END -->
