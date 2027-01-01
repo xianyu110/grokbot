@@ -88,9 +88,9 @@
 
 | 资源 | Stars | 最后更新（JST） | 许可证 | 简介 |
 | --- | ---: | --- | --- | --- |
-| [sit-in/awesome-grokbot-playbooks](https://github.com/sit-in/awesome-grokbot-playbooks) | 532 | 2026-12-31 | MIT | 以中文为主的配方库，按输入、步骤、提示词和产出整理用法，并标注验证情况。 |
+| [sit-in/awesome-grokbot-playbooks](https://github.com/sit-in/awesome-grokbot-playbooks) | 532 | 2027-01-01 | MIT | 以中文为主的配方库，按输入、步骤、提示词和产出整理用法，并标注验证情况。 |
 | [cobusgreyling/grok-bot-templates](https://github.com/cobusgreyling/grok-bot-templates) | 189 | 2026-09-24 | MIT | 英文模板工程套件，提供 Bot 模板规范、评分、命令行工具和测试。 |
-| [timscheuerai/grokbot-gtm-team](https://github.com/timscheuerai/grokbot-gtm-team) | 60 | 2026-10-15 | MIT | 销售与增长团队案例，包含多个 Bot 的分工、协作规则和搭建提示词。 |
+| [timscheuerai/grokbot-gtm-team](https://github.com/timscheuerai/grokbot-gtm-team) | 61 | 2026-10-15 | MIT | 销售与增长团队案例，包含多个 Bot 的分工、协作规则和搭建提示词。 |
 | [jaskirat1616/grok-skills](https://github.com/jaskirat1616/grok-skills) | 42 | 2026-08-30 | MIT | 可按任务挑选的英文 Grok Skill 集合，适合参考和改写为自定义技能。 |
 | [siuserxiaowei/grokbot-recipes](https://github.com/siuserxiaowei/grokbot-recipes) | 11 | 2026-12-30 | MIT | 中文配方与生态清单，提供可直接参考的 Grok Bot 使用方法。 |
 
@@ -98,11 +98,11 @@
 
 | 资源 | Stars | 最后更新（JST） | 许可证 | 简介 |
 | --- | ---: | --- | --- | --- |
-| [RongleCat/awesome-grok-bot](https://github.com/ronglecat/awesome-grok-bot) | 539 | 2026-10-10 | 自定义/未识别 | 铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。 |
+| [RongleCat/awesome-grok-bot](https://github.com/ronglecat/awesome-grok-bot) | 540 | 2026-10-10 | 自定义/未识别 | 铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。 |
 | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) | 456 | 2026-12-15 | 自定义/未识别 | 双语公开 Bot 分享目录，逐条检查分享链接并记录来源。 |
-| [elie222/botdirectory.ai](https://github.com/elie222/botdirectory.ai) | 399 | 2026-12-31 | MIT | 支持 Grok Bot 等多个平台的开源提示词目录，提供 API、MCP 和插件。 |
-| [majiayu000/awesome-grok-bot](https://github.com/majiayu000/awesome-grok-bot) | 238 | 2026-12-31 | CC0-1.0 | 可搜索的双语 Bot 目录，按岗位分类，并收录案例和团队配置。 |
-| [ZeroPointRepo/awesome-grok-bot](https://github.com/zeropointrepo/awesome-grok-bot) | 159 | 2026-10-04 | 自定义/未识别 | 聚焦 Grok Bot 扩展生态，整理 Skills、插件、MCP 和相关教程。 |
+| [elie222/botdirectory.ai](https://github.com/elie222/botdirectory.ai) | 401 | 2027-01-01 | MIT | 支持 Grok Bot 等多个平台的开源提示词目录，提供 API、MCP 和插件。 |
+| [majiayu000/awesome-grok-bot](https://github.com/majiayu000/awesome-grok-bot) | 239 | 2027-01-01 | CC0-1.0 | 可搜索的双语 Bot 目录，按岗位分类，并收录案例和团队配置。 |
+| [ZeroPointRepo/awesome-grok-bot](https://github.com/zeropointrepo/awesome-grok-bot) | 160 | 2026-10-04 | 自定义/未识别 | 聚焦 Grok Bot 扩展生态，整理 Skills、插件、MCP 和相关教程。 |
 
 ## 社区实战与新发现仓库
 
@@ -113,15 +113,15 @@
 | [GrokBotGuide 中文站](https://grokbotguide.ai/zh) | — | — | — | 提供中文教程、角色模板和自动化工作流参考。 |
 | [阿幸：Grok Bot 官方实战手册中文版](https://hsingdaily.com/resources/grok-bot-guide-zh) | — | — | — | 以繁体中文整理官方实战指南，并附中文设置示例。 |
 | [DataCamp：每周 AI 研究助手](https://www.datacamp.com/tutorial/grok-bot-tutorial) | — | — | — | 通过每周研究任务学习创建 Bot、检查结果、保存 Skill 和设置 Routine。 |
-| [Deepusleepy/t3-tots](https://github.com/deepusleepy/t3-tots) | 264 | 2026-12-30 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Grok Bot companion for T3 Code. |
-| [roan-maverick/Grok-Bot-Trader](https://github.com/roan-maverick/grok-bot-trader) | 253 | 2026-12-01 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Multi-agent Trading System with Grok Bot. |
-| [ScriptedAlchemy/grok-bot-cli](https://github.com/scriptedalchemy/grok-bot-cli) | 229 | 2026-12-29 | MIT | 用于操作或管理 Grok Bot 的社区开发工具。 原文简介：CLI for Grok Bot agents and groups: create, update, message, inspect threads, and automate cleanup |
+| [Deepusleepy/t3-tots](https://github.com/deepusleepy/t3-tots) | 264 | 2026-12-31 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Grok Bot companion for T3 Code. |
+| [roan-maverick/Grok-Bot-Trader](https://github.com/roan-maverick/grok-bot-trader) | 258 | 2026-12-01 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Multi-agent Trading System with Grok Bot. |
+| [ScriptedAlchemy/grok-bot-cli](https://github.com/scriptedalchemy/grok-bot-cli) | 229 | 2027-01-01 | MIT | 用于操作或管理 Grok Bot 的社区开发工具。 原文简介：CLI for Grok Bot agents and groups: create, update, message, inspect threads, and automate cleanup |
 | [Lniosy/grok-bot-relay](https://github.com/lniosy/grok-bot-relay) | 151 | 2026-12-15 | MIT | 连接 Grok Bot 与其他工具或平台的社区集成项目。 原文简介：Grok Bot Relay（Grok Bot 中继）— Connect Grok Bot across DeepSeek Harness, Claude Code, Codex, ZCode, Cursor &amp; any MCP/CLI agent. |
 | [robbin/grokbot-local-agent](https://github.com/robbin/grokbot-local-agent) | 105 | 2026-12-22 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Let Grok Bot hand heavy work to a local agent (Pi) on its own computer, and get woken by webhook when tasks finish. |
 | [RongleCat/grok-bot-anywhere](https://github.com/ronglecat/grok-bot-anywhere) | 93 | 2026-12-24 | MIT | 用于操作或管理 Grok Bot 的社区开发工具。 原文简介：Grok Bot Anywhere: Electron desktop client with macOS native composer and dynamic WeChat share destinations |
 | [Anil-matcha/awesome-grok-bot](https://github.com/anil-matcha/awesome-grok-bot) | 91 | 2026-09-20 | 未声明 | 汇总 Grok Bot 相关资源的社区目录。 原文简介：A curated list of ready-to-use Grok bot templates across productivity, sales, marketing, ops, success, and personal workflows. |
 | [jaredtrichard/grok-factory](https://github.com/jaredtrichard/grok-factory) | 83 | 2026-10-06 | 未声明 | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Grok Bot factory: software, research, and general-purpose on Grok Ship OS |
-| [ZeroPointRepo/GrokBotDev](https://github.com/zeropointrepo/grokbotdev) | 77 | 2026-12-15 | MIT | 汇总 Grok Bot 相关资源的社区目录。 原文简介：An open, agent-run directory of Grok Bot prompts, plugins, and use cases. PRs are the write API. |
+| [ZeroPointRepo/GrokBotDev](https://github.com/zeropointrepo/grokbotdev) | 78 | 2026-12-15 | MIT | 汇总 Grok Bot 相关资源的社区目录。 原文简介：An open, agent-run directory of Grok Bot prompts, plugins, and use cases. PRs are the write API. |
 | [mKay00/grok-bot-second-brain](https://github.com/mkay00/grok-bot-second-brain) | 76 | 2026-08-31 | 未声明 | 帮助 Grok Bot 保存和整理工作信息的社区项目。 原文简介：Consolidation plan for a personal Grok Bot second brain |
 | [RongleCat/grok-bot-clipper](https://github.com/ronglecat/grok-bot-clipper) | 75 | 2026-10-18 | 自定义/未识别 | Grok Bot 第三方网页采集与聊天助手。 原文简介：Unofficial Grok Bot browser extension — capture web pages, screenshots and social posts, collect context, and send it to your BOTs. / Grok… |
 | [tiagovilasboas/grok-bot-architecture](https://github.com/tiagovilasboas/grok-bot-architecture) | 74 | 2026-12-25 | MIT | 连接 Grok Bot 与其他工具或平台的社区集成项目。 原文简介：MCP-native multi-agent architecture with desktop agents and human-in-the-loop gates |
@@ -130,7 +130,7 @@
 | [chuplung/unstoppable-grokbot](https://github.com/chuplung/unstoppable-grokbot) | 64 | 2026-12-12 | MIT | 帮助 Grok Bot 保存和整理工作信息的社区项目。 原文简介：Your GrokBots forget, repeat mistakes and lose work at the limit. This fixes it. One shared brain for all your Bots, plus everything ChatGP… |
 | [sarbarshem/grok-bot-3d-campus](https://github.com/sarbarshem/grok-bot-3d-campus) | 62 | 2026-11-07 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：A 3D campus for your Grok Bot teams: walk into each team's room, see what every bot is working on, where the credits go, and approve their… |
 | [zhulin025/LaoA-GrokBot](https://github.com/zhulin025/laoa-grokbot) | 62 | 2026-08-14 | MIT | 一个可定制、可随机组合并生成分享卡的 GrokBot 表情动作实验室。 |
-| [51bodila/awesome-grokbot-trading](https://github.com/51bodila/awesome-grokbot-trading) | 60 | 2026-12-11 | 自定义/未识别 | 介绍 Grok Bot 使用方法的社区教程。 原文简介：Learn quant trading from zero with Grok Bot: 44 strategies, 13 backtests, 100 prompts and a 7-agent paper-trading desk that runs 24/7. |
+| [51bodila/awesome-grokbot-trading](https://github.com/51bodila/awesome-grokbot-trading) | 61 | 2026-12-11 | 自定义/未识别 | 介绍 Grok Bot 使用方法的社区教程。 原文简介：Learn quant trading from zero with Grok Bot: 44 strategies, 13 backtests, 100 prompts and a 7-agent paper-trading desk that runs 24/7. |
 | [MrBekoX/root-agent-skill-framework](https://github.com/mrbekox/root-agent-skill-framework) | 57 | 2026-12-31 | MIT | 提供 Grok Bot 模板、角色配置或提示词的社区项目。 原文简介：Root Agent for Grok Bot: sizes the team a request needs, creates the Bots, and delegates day-to-day management to Leads. Description, skill… |
 | [brokep/grok-bots-for-deepseek-harness](https://github.com/brokep/grok-bots-for-deepseek-harness) | 54 | 2026-10-16 | 未声明 | 连接 Grok Bot 与其他工具或平台的社区集成项目。 原文简介：90 Grok Bot marketplace agents as DeepSeek Harness plugin bundles with a plugin-market index |
 | [little-thing/grok-wechat-plugin](https://github.com/little-thing/grok-wechat-plugin) | 53 | 2026-12-15 | 未声明 | Grok Bot 的微信 iLink 渠道。入站走 webhook 唤醒。 |
@@ -139,12 +139,12 @@
 | [jeffhuber/grokbot-imessage-skill](https://github.com/jeffhuber/grokbot-imessage-skill) | 50 | 2026-12-27 | MIT | 为 Grok Bot 扩展任务能力的社区 Skill 项目。 原文简介：macOS iMessage skill for Grok Bot — local launchd helper bridge to read, triage, search, and send iMessages |
 | [pftq/GrokBot](https://github.com/pftq/grokbot) | 49 | 2025-11-20 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：It's alive! Grok (or ChatGPT 5) living on your desktop with control of the mouse/keyboard. |
 | [chuplung/grokbot-x-astra](https://github.com/chuplung/grokbot-x-astra) | 48 | 2026-12-13 | MIT | 提供 Grok Bot 模板、角色配置或提示词的社区项目。 原文简介：GrokBot gives the orders. GPT-6.3 Astra writes the code. 20 recipes: Sentry, PagerDuty, Linear, Slack, email or CI signal in, tested fix ou… |
+| [lroolle/awesome-grokbot-templates](https://github.com/lroolle/awesome-grokbot-templates) | 48 | 2026-09-04 | 自定义/未识别 | 汇总 Grok Bot 相关资源的社区目录。 原文简介：Public Grok Bot templates you can add. Live x.ai/bot share links, grouped by job. |
 | [jeremybrasher/grokbot-skills](https://github.com/jeremybrasher/grokbot-skills) | 46 | 2026-12-21 | 未声明 | 汇总 Grok Bot 相关资源的社区目录。 原文简介：Grok Bot skill collection, sourced from awesome-claude-skills with licenses kept. |
-| [lroolle/awesome-grokbot-templates](https://github.com/lroolle/awesome-grokbot-templates) | 46 | 2026-09-04 | 自定义/未识别 | 汇总 Grok Bot 相关资源的社区目录。 原文简介：Public Grok Bot templates you can add. Live x.ai/bot share links, grouped by job. |
 | [mergisi/awesome-grokbot](https://github.com/mergisi/awesome-grokbot) | 46 | 2026-08-20 | CC0-1.0 | 汇总 Grok Bot 相关资源的社区目录。 原文简介：Curated copy-paste Grok Bot profiles, skills, and team templates. |
 | [steve228uk/grok-bot-shopping](https://github.com/steve228uk/grok-bot-shopping) | 38 | 2026-08-28 | 未声明 | 为 Grok Bot 扩展任务能力的社区 Skill 项目。 原文简介：Grok Bot shopping skills: UCP/merchant checkout, Shopify discount tests, Stripe Onelink. Paste INSTALL.md to Grok Bot to install. |
-| [ChrisHKAI/usegrokbot](https://github.com/chrishkai/usegrokbot) | 35 | 2026-12-31 | MIT | 提供 Grok Bot 模板、角色配置或提示词的社区项目。 原文简介：Searchable library of Grok Bot use cases, prompts and workflows. |
-| [templatesgrokbot/templatesgrokbot.com](https://github.com/templatesgrokbot/templatesgrokbot.com) | 35 | 2026-12-29 | MIT | 汇总 Grok Bot 相关资源的社区目录。 原文简介：TemplatesGrokBot.com is a library of 3,000+ ready-made Grok Bot templates. Search by task or job title, install any bot in Grokbot in minut… |
+| [ChrisHKAI/usegrokbot](https://github.com/chrishkai/usegrokbot) | 35 | 2027-01-01 | MIT | 提供 Grok Bot 模板、角色配置或提示词的社区项目。 原文简介：Searchable library of Grok Bot use cases, prompts and workflows. |
+| [templatesgrokbot/templatesgrokbot.com](https://github.com/templatesgrokbot/templatesgrokbot.com) | 35 | 2027-01-01 | MIT | 汇总 Grok Bot 相关资源的社区目录。 原文简介：TemplatesGrokBot.com is a library of 3,000+ ready-made Grok Bot templates. Search by task or job title, install any bot in Grokbot in minut… |
 | [jakob-bu/grok-bot-linux-unofficial](https://github.com/jakob-bu/grok-bot-linux-unofficial) | 34 | 2026-08-30 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Unofficial Linux port of the Grok Bot desktop app |
 | [ShuhangGe/grokbot-queue](https://github.com/shuhangge/grokbot-queue) | 33 | 2026-11-25 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Run tasks on multiple Cursor Grok Bots in parallel — your laptop's RAM stays flat because the work happens in the cloud. No official API: d… |
 | [diginno-net/grokbot-dsh-orchestrator-vn](https://github.com/diginno-net/grokbot-dsh-orchestrator-vn) | 31 | 2026-10-21 | 自定义/未识别 | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Biến Grok Bot thành lớp điều phối, DeepSeek Harness làm worker giá rẻ — tiết kiệm quota, chạy liên tục |
@@ -152,7 +152,7 @@
 | [robzilla1738/grokbot-notch](https://github.com/robzilla1738/grokbot-notch) | 30 | 2026-10-28 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：Native macOS Notch companion for Desktop Grok Bot with flat Motion Lab characters and live xAI Realtime Voice Mode |
 | [Chasen-Liao/grokbot-and-pi](https://github.com/chasen-liao/grokbot-and-pi) | 29 | 2026-11-11 | MIT | 与 Grok Bot 相关的社区工具或实践项目。 原文简介：GAP — Grokbot And Pi: use Pi as a Grok Bot subagent via pi-task (RPC), with webhook wake and a disaster-delete guard |
 | [dimpurr/grok-bot-gateway](https://github.com/dimpurr/grok-bot-gateway) | 29 | 2026-11-05 | Apache-2.0 | 连接 Grok Bot 与其他工具或平台的社区集成项目。 原文简介：Grok Bot's official external channel gateway, with a return path you choose. |
-| [BeatAPI/grokbot-growth](https://github.com/beatapi/grokbot-growth) | 27 | 2026-10-31 | MIT | Grok Bot 出海增长开工包：一份技能包，让你的 Grok Bot 搭出按岗位分工的出海增长 Bot 团队。由 BeatAPI 出品。 |
+| [adam91holt/grokbot-sdk](https://github.com/adam91holt/grokbot-sdk) | 26 | 2026-08-19 | MIT | 连接 Grok Bot 与其他工具或平台的社区集成项目。 原文简介：TypeScript SDK for a running Grok Bot host: typed gateway client plus sand-data disk readers |
 
 ## 维护说明
 

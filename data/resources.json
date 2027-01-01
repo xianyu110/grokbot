@@ -500,7 +500,7 @@
       "full_name": "51bodila/awesome-grokbot-trading",
       "license": "自定义/未识别",
       "pushed_at": "2026-12-11T00:04:51Z",
-      "stars": 60
+      "stars": 61
     },
     "source": "discovered",
     "summary": "介绍 Grok Bot 使用方法的社区教程。",
@@ -509,6 +509,25 @@
     ],
     "title": "51bodila/awesome-grokbot-trading",
     "url": "https://github.com/51bodila/awesome-grokbot-trading"
+  },
+  {
+    "category": "community",
+    "github": {
+      "archived": false,
+      "description": "TypeScript SDK for a running Grok Bot host: typed gateway client plus sand-data disk readers",
+      "forks": 5,
+      "full_name": "adam91holt/grokbot-sdk",
+      "license": "MIT",
+      "pushed_at": "2026-08-19T01:50:58Z",
+      "stars": 26
+    },
+    "source": "discovered",
+    "summary": "连接 Grok Bot 与其他工具或平台的社区集成项目。",
+    "tags": [
+      "自动发现"
+    ],
+    "title": "adam91holt/grokbot-sdk",
+    "url": "https://github.com/adam91holt/grokbot-sdk"
   },
   {
     "category": "books",
@@ -574,25 +593,6 @@
     "category": "community",
     "github": {
       "archived": false,
-      "description": "Grok Bot 出海增长开工包：一份技能包，让你的 Grok Bot 搭出按岗位分工的出海增长 Bot 团队。由 BeatAPI 出品。",
-      "forks": 6,
-      "full_name": "BeatAPI/grokbot-growth",
-      "license": "MIT",
-      "pushed_at": "2026-10-31T10:46:52Z",
-      "stars": 27
-    },
-    "source": "discovered",
-    "summary": "Grok Bot 出海增长开工包：一份技能包，让你的 Grok Bot 搭出按岗位分工的出海增长 Bot 团队。由 BeatAPI 出品。",
-    "tags": [
-      "自动发现"
-    ],
-    "title": "BeatAPI/grokbot-growth",
-    "url": "https://github.com/beatapi/grokbot-growth"
-  },
-  {
-    "category": "community",
-    "github": {
-      "archived": false,
       "description": "90 Grok Bot marketplace agents as DeepSeek Harness plugin bundles with a plugin-market index",
       "forks": 9,
       "full_name": "brokep/grok-bots-for-deepseek-harness",
@@ -635,7 +635,7 @@
       "forks": 4,
       "full_name": "ChrisHKAI/usegrokbot",
       "license": "MIT",
-      "pushed_at": "2026-12-30T21:17:45Z",
+      "pushed_at": "2026-12-31T21:36:06Z",
       "stars": 35
     },
     "source": "discovered",
@@ -712,7 +712,7 @@
       "forks": 24,
       "full_name": "Deepusleepy/t3-tots",
       "license": "MIT",
-      "pushed_at": "2026-12-30T09:24:20Z",
+      "pushed_at": "2026-12-31T11:25:35Z",
       "stars": 264
     },
     "source": "discovered",
@@ -766,11 +766,11 @@
     "github": {
       "archived": false,
       "description": "Open-source directory of agent-bot prompts for Grok Bot, Rakazo, and any agent — botdirectory.ai",
-      "forks": 159,
+      "forks": 161,
       "full_name": "elie222/botdirectory.ai",
       "license": "MIT",
-      "pushed_at": "2026-12-31T03:20:47Z",
-      "stars": 399
+      "pushed_at": "2027-01-01T03:57:18Z",
+      "stars": 401
     },
     "source": "curated",
     "summary": "支持 Grok Bot 等多个平台的开源提示词目录，提供 API、MCP 和插件。",
@@ -1019,11 +1019,11 @@
     "github": {
       "archived": false,
       "description": "Public Grok Bot templates you can add. Live x.ai/bot share links, grouped by job.",
-      "forks": 14,
+      "forks": 15,
       "full_name": "lroolle/awesome-grokbot-templates",
       "license": "自定义/未识别",
       "pushed_at": "2026-09-04T04:35:04Z",
-      "stars": 46
+      "stars": 48
     },
     "source": "discovered",
     "summary": "汇总 Grok Bot 相关资源的社区目录。",
@@ -1060,8 +1060,8 @@
       "forks": 71,
       "full_name": "majiayu000/awesome-grok-bot",
       "license": "CC0-1.0",
-      "pushed_at": "2026-12-31T01:27:53Z",
-      "stars": 238
+      "pushed_at": "2027-01-01T01:39:02Z",
+      "stars": 239
     },
     "source": "curated",
     "summary": "可搜索的双语 Bot 目录，按岗位分类，并收录案例和团队配置。",
@@ -1157,7 +1157,7 @@
       "full_name": "roan-maverick/Grok-Bot-Trader",
       "license": "MIT",
       "pushed_at": "2026-12-01T12:43:44Z",
-      "stars": 253
+      "stars": 258
     },
     "source": "discovered",
     "summary": "与 Grok Bot 相关的社区工具或实践项目。",
@@ -1210,11 +1210,11 @@
     "github": {
       "archived": false,
       "description": "Curated bilingual list of Grok Bot resources — always-on AI teammates with their own cloud computer.",
-      "forks": 97,
+      "forks": 98,
       "full_name": "RongleCat/awesome-grok-bot",
       "license": "自定义/未识别",
       "pushed_at": "2026-10-10T00:16:45Z",
-      "stars": 539
+      "stars": 540
     },
     "source": "curated",
     "summary": "铁柱AGI 维护的中英日三语导航，汇总官方资源、教程、案例和扩展工具。",
@@ -1311,7 +1311,7 @@
       "forks": 59,
       "full_name": "ScriptedAlchemy/grok-bot-cli",
       "license": "MIT",
-      "pushed_at": "2026-12-29T14:37:26Z",
+      "pushed_at": "2026-12-31T17:01:53Z",
       "stars": 229
     },
     "source": "discovered",
@@ -1365,10 +1365,10 @@
     "github": {
       "archived": false,
       "description": "中文 Grok Bot 玩法与可抄配方清单：作战室、雷达 Routine、额度体检… 由 Grok Bot + Claude 协作维护 | Chinese-first Grok Bot playbooks",
-      "forks": 67,
+      "forks": 68,
       "full_name": "sit-in/awesome-grokbot-playbooks",
       "license": "MIT",
-      "pushed_at": "2026-12-31T02:39:09Z",
+      "pushed_at": "2027-01-01T02:34:23Z",
       "stars": 532
     },
     "source": "curated",
@@ -1447,7 +1447,7 @@
       "forks": 3,
       "full_name": "templatesgrokbot/templatesgrokbot.com",
       "license": "MIT",
-      "pushed_at": "2026-12-28T20:40:53Z",
+      "pushed_at": "2027-01-01T00:00:59Z",
       "stars": 35
     },
     "source": "discovered",
@@ -1486,7 +1486,7 @@
       "full_name": "timscheuerai/grokbot-gtm-team",
       "license": "MIT",
       "pushed_at": "2026-10-14T15:02:27Z",
-      "stars": 60
+      "stars": 61
     },
     "source": "curated",
     "summary": "销售与增长团队案例，包含多个 Bot 的分工、协作规则和搭建提示词。",
@@ -1524,11 +1524,11 @@
     "github": {
       "archived": false,
       "description": "Grok Bot skills, plugins, and MCP servers: 60+ verified entries plus self-hosted alternatives.",
-      "forks": 70,
+      "forks": 72,
       "full_name": "ZeroPointRepo/awesome-grok-bot",
       "license": "自定义/未识别",
       "pushed_at": "2026-10-04T10:50:58Z",
-      "stars": 159
+      "stars": 160
     },
     "source": "curated",
     "summary": "聚焦 Grok Bot 扩展生态，整理 Skills、插件、MCP 和相关教程。",
@@ -1549,7 +1549,7 @@
       "full_name": "ZeroPointRepo/GrokBotDev",
       "license": "MIT",
       "pushed_at": "2026-12-14T22:22:13Z",
-      "stars": 77
+      "stars": 78
     },
     "source": "discovered",
     "summary": "汇总 Grok Bot 相关资源的社区目录。",
